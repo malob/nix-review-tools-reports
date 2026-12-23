@@ -4,7 +4,7 @@ categories: nixpkgs:staging-next
 ---
 # Evals report
 
-*Report built at 2026-12-23 09:20:08 UTC*
+*Report built at 2026-12-23 17:24:12 UTC*
 
 Built for evals:
 
@@ -15,7 +15,7 @@ Built for evals:
 ### x86_64-linux
 
 
-<details><summary>3147 issues</summary>
+<details><summary>3159 issues</summary>
 <table>
 <thead><tr>
 <th>job</th>
@@ -18375,6 +18375,48 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077685'>python315Packages.amaranth-boards.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077685/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077685/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077685/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077686'>python315Packages.amaranth-soc.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077686/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077686/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077686/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077682'>python315Packages.amaranth.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077682/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077682/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077682/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357901152'>python315Packages.amazon-ion.x86_64-linux</a></tt>
 </summary>
 <ul>
@@ -18606,6 +18648,20 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.15-pyqt6-6.11.0</tt> <br /> <a href='https://hydra.nixos.org/build/358067187/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358067187/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067187/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077699'>python315Packages.edalize.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077699/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077699/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077699/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
 </li>
 </ul>
 </details>
@@ -18920,6 +18976,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.15-sip-4.19.25</tt> <br /> <a href='https://hydra.nixos.org/build/357389712/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357389712/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357389712/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357249042'>build 357249042</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077715'>python315Packages.luna-soc.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077715/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077715/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077715/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077712'>python315Packages.luna-usb.x86_64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077712/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077712/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077712/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077755'>build 358077755</a>
 </li>
 </ul>
 </details>
@@ -23632,6 +23716,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357804366'>adno.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076023'>affine.x86_64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -28827,6 +28917,18 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358076821'>logseq-og.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076820'>logseq.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/358063323'>lomiri.lomiri-indicator-network.x86_64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -33633,6 +33735,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077755'>python315Packages.yosys.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357250145'>python315Packages.zxcvbn-rs-py.x86_64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -33796,6 +33904,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357393457'>rfc-bibtex.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077788'>ride.x86_64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -34773,6 +34887,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358078184'>ytmdesktop.x86_64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357836323'>zabbix-cli.x86_64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -34910,7 +35030,7 @@ Built for evals:
 ### aarch64-linux
 
 
-<details><summary>2901 issues</summary>
+<details><summary>3062 issues</summary>
 <table>
 <thead><tr>
 <th>job</th>
@@ -34945,6 +35065,23 @@ Built for evals:
 <tt><a href='https://hydra.nixos.org/build/358067684'>tests.testers.runCommand.bork.aarch64-linux</a></tt>
 </td>
 <td>Aborted</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061496'>aclpubcheck.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061496/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358061496/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061496/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
 </tr>
 <tr>
 <td>
@@ -35005,6 +35142,26 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>hdf5-threadsafe-2.3.0</tt> <br /> <a href='https://hydra.nixos.org/build/357676475/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357676475/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357676475/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357697096'>build 357697096</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061528'>alpaca.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061528/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358061528/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061528/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061528/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358061528/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061528/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -35124,6 +35281,26 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.14-pcffont-0.0.33</tt> <br /> <a href='https://hydra.nixos.org/build/358061579/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358061579/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061579/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357725958'>build 357725958</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358016891'>authentik.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-django-dramatiq-postgres-2026.5.6</tt> <br /> <a href='https://hydra.nixos.org/build/358016891/step/7/log'>log</a>, <a href='https://hydra.nixos.org/build/358016891/step/7/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358016891/step/7/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-django-dramatiq-postgres-2026.5.6</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-django-dramatiq-postgres-2026.5.6</tt> <br /> <a href='https://hydra.nixos.org/build/358016891/step/5/log'>log</a>, <a href='https://hydra.nixos.org/build/358016891/step/5/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358016891/step/5/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -35401,6 +35578,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076083'>bitbake-language-server.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-oelint-parser-8.14.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076083/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076083/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076083/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357895180'>bookworm.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -35437,6 +35628,29 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>gnustep-base-1.29.0</tt> <br /> <a href='https://hydra.nixos.org/build/358061696/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358061696/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061696/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/357805491'>browsr.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/357805491/step/4/log'>log</a>, <a href='https://hydra.nixos.org/build/357805491/step/4/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357805491/step/4/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/357805491/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/357805491/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357805491/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moto-5.2.7</tt> <br /> <a href='https://hydra.nixos.org/build/357805491/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357805491/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357805491/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357822942'>build 357822942</a>
 </li>
 </ul>
 </details>
@@ -35534,6 +35748,26 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358017028'>cartography.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-modal-1.6.2</tt> <br /> <a href='https://hydra.nixos.org/build/358017028/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358017028/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358017028/step/3/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-modal-1.6.2</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-modal-1.6.2</tt> <br /> <a href='https://hydra.nixos.org/build/358017028/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358017028/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358017028/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357805764'>censor.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -35545,6 +35779,23 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/357805764/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357805764/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357805764/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357831864'>build 357831864</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061761'>cgt-calc.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061761/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358061761/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061761/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061528'>build 358061528</a>
 </li>
 </ul>
 </details>
@@ -35707,6 +35958,57 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061849'>contact.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061849/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358061849/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061849/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061861'>convertx.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061861/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358061861/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061861/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061528'>build 358061528</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358061882'>crewai.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061882/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358061882/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358061882/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357895269'>crosspatch.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -35797,6 +36099,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>gnustep-base-1.29.0</tt> <br /> <a href='https://hydra.nixos.org/build/357895290/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357895290/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357895290/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357895529'>build 357895529</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076271'>devenv.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>nix-fetchers-2.35</tt> <br /> <a href='https://hydra.nixos.org/build/358076271/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076271/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076271/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -36143,6 +36459,54 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-httpsig-1.3.0</tt> <br /> <a href='https://hydra.nixos.org/build/357722938'>build 357722938</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076288'>drawio-headless.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>npm-lockfile-fix-0.1.1</tt> <br /> <a href='https://hydra.nixos.org/build/358076288/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076288/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076288/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076287'>build 358076287</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076287'>drawio.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>npm-lockfile-fix-0.1.1</tt> <br /> <a href='https://hydra.nixos.org/build/358076287/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076287/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076287/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358017224'>dvc-with-remotes.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-test-utils-0.1.0</tt> <br /> <a href='https://hydra.nixos.org/build/358017224/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358017224/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358017224/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077528'>build 358077528</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-test-utils-0.1.0</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-test-utils-0.1.0</tt> <br /> <a href='https://hydra.nixos.org/build/358020295'>build 358020295</a>
 </li>
 </ul>
 </details>
@@ -36642,11 +37006,53 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076434'>gitlabform.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yamlpath-3.9.1</tt> <br /> <a href='https://hydra.nixos.org/build/358076434/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076434/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076434/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357685889'>glirc.aarch64-linux</a></tt>
 </summary>
 <ul>
 <li>
 <b>=> Failed</b> <tt>hookup-0.8</tt> <br /> <a href='https://hydra.nixos.org/build/357685889/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357685889/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357685889/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357692414'>build 357692414</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076453'>glitchtip.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-django-allauth-async-65.19.1.1</tt> <br /> <a href='https://hydra.nixos.org/build/358076453/step/4/log'>log</a>, <a href='https://hydra.nixos.org/build/358076453/step/4/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076453/step/4/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076446'>gnome-secrets.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pykeepass-4.2.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076446/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076446/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076446/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -41830,11 +42236,42 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076658'>ki-ng.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>anki-26.11</tt> <br /> <a href='https://hydra.nixos.org/build/358076658/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358076658/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076658/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076025'>build 358076025</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358062733'>kibot.aarch64-linux</a></tt>
 </summary>
 <ul>
 <li>
 <b>=> Failed</b> <tt>interactive-html-bom-inti-cmnb-2.11.2-1</tt> <br /> <a href='https://hydra.nixos.org/build/358062733/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358062733/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358062733/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358062649'>build 358062649</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358062748'>kirocrew.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358062748/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358062748/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358062748/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
 </li>
 </ul>
 </details>
@@ -41869,6 +42306,43 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-python-discovery-1.9.0</tt> <br /> <a href='https://hydra.nixos.org/build/357700312/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357700312/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357700312/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357727548'>build 357727548</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/357811579'>krr.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.13-pydantic-1.10.27</tt> <br /> <a href='https://hydra.nixos.org/build/357811579/step/6/log'>log</a>, <a href='https://hydra.nixos.org/build/357811579/step/6/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357811579/step/6/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.13-pydantic-1.10.27</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.13-pydantic-1.10.27</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.13-moto-5.2.7</tt> <br /> <a href='https://hydra.nixos.org/build/357811579/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/357811579/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357811579/step/3/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076678'>lasuite-drive.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-drf-standardized-errors-0.16.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076678/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358076678/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076678/step/2/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -42114,6 +42588,43 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076698'>librelane.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>or-tools-9.15</tt> <br /> <a href='https://hydra.nixos.org/build/358076698/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076698/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076698/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358062817'>libretranslate.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358062817/step/4/log'>log</a>, <a href='https://hydra.nixos.org/build/358062817/step/4/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358062817/step/4/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-session-0.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358062817/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358062817/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358062817/step/3/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/358062817/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358062817/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358062817/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357701765'>librum.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -42125,6 +42636,26 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/357701765/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357701765/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357701765/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358018695'>litellm.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-podman-5.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358018695/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358018695/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358018695/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357872198'>build 357872198</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-podman-5.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/357872198'>build 357872198</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-pypdf-7.4.2</tt> <br /> <a href='https://hydra.nixos.org/build/358018695/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358018695/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358018695/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358021285'>build 358021285</a>
 </li>
 </ul>
 </details>
@@ -42179,6 +42710,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/357870603/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357870603/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357870603/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357870600'>build 357870600</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076783'>lixPackageSets.latest.nix-direnv.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076783/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076783/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076783/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
 </li>
 </ul>
 </details>
@@ -42273,6 +42818,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076770'>lixPackageSets.latest.nix-update.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076770/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076770/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076770/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357870627'>lixPackageSets.latest.nixos-anywhere.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -42298,6 +42857,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/357870617/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357870617/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357870617/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357870621'>build 357870621</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076769'>lixPackageSets.latest.nixpkgs-review.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076769/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076769/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076769/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076777'>lixPackageSets.latest.nixpkgs-reviewFull.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076777/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076777/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076777/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
 </li>
 </ul>
 </details>
@@ -42349,6 +42936,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/357870681/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357870681/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357870681/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357870600'>build 357870600</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076782'>lixPackageSets.lix_2_96.nix-direnv.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076782/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358076782/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076782/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
 </li>
 </ul>
 </details>
@@ -42443,6 +43044,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076787'>lixPackageSets.lix_2_96.nix-update.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076787/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076787/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076787/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357870706'>lixPackageSets.lix_2_96.nixos-anywhere.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -42468,6 +43083,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/357870710/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357870710/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357870710/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357870621'>build 357870621</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076790'>lixPackageSets.lix_2_96.nixpkgs-review.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076790/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076790/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076790/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076791'>lixPackageSets.lix_2_96.nixpkgs-reviewFull.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>lix-2.96.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076791/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076791/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076791/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076787'>build 358076787</a>
 </li>
 </ul>
 </details>
@@ -42992,6 +43635,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358063594'>markitdown-mcp.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358063594/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358063594/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358063594/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357705574'>mcomix.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -43062,6 +43722,23 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>unicode-collation-0.1.3.7</tt> <br /> <a href='https://hydra.nixos.org/build/357705781/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357705781/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357705781/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357696444'>build 357696444</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358063643'>meshtastic.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358063643/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358063643/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358063643/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> 
 </li>
 </ul>
 </details>
@@ -43161,6 +43838,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>vibe-rs-3.2.7</tt> <br /> <a href='https://hydra.nixos.org/build/357912412/step/4/log'>log</a>, <a href='https://hydra.nixos.org/build/357912412/step/4/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357912412/step/4/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076915'>mlflow-server.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358076915/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076915/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076915/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358076910'>mnemosyne.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>anki-26.11</tt> <br /> <a href='https://hydra.nixos.org/build/358076910/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358076910/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358076910/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076025'>build 358076025</a>
 </li>
 </ul>
 </details>
@@ -43390,6 +44095,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077137'>oelint-adv.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-oelint-parser-8.14.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077137/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077137/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077137/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076083'>build 358076083</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357814544'>onlyoffice-documentserver.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -43415,6 +44134,20 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>open-interpreter-package-aarch64-unknown-linux-musl.tar.gz</tt> <br /> <a href='https://hydra.nixos.org/build/357711222/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357711222/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357711222/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077160'>open-suite.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>source</tt> <br /> <a href='https://hydra.nixos.org/build/358077160/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077160/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077160/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -43506,6 +44239,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>gnustep-base-1.29.0</tt> <br /> <a href='https://hydra.nixos.org/build/357898622/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357898622/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357898622/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357895529'>build 357895529</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077151'>openroad.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>or-tools-9.15</tt> <br /> <a href='https://hydra.nixos.org/build/358077151/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077151/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077151/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076698'>build 358076698</a>
 </li>
 </ul>
 </details>
@@ -43656,6 +44403,54 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>gnustep-base-1.29.0</tt> <br /> <a href='https://hydra.nixos.org/build/357898648/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357898648/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357898648/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357895529'>build 357895529</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358064542'>owocr.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358064542/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358064542/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358064542/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358064548'>pandera.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358064548/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358064548/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358064548/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077162'>pandoc-drawio-filter.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>npm-lockfile-fix-0.1.1</tt> <br /> <a href='https://hydra.nixos.org/build/358077162/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077162/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077162/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076287'>build 358076287</a>
 </li>
 </ul>
 </details>
@@ -43837,6 +44632,46 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>turbo-unwrapped-2.11.14</tt> <br /> <a href='https://hydra.nixos.org/build/357815192/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357815192/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357815192/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357749010'>build 357749010</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358019438'>pgadmin4-desktopmode.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> <a href='https://hydra.nixos.org/build/358019438/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358019438/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358019438/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358019430'>build 358019430</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> <a href='https://hydra.nixos.org/build/358019430'>build 358019430</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358019430'>pgadmin4.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> <a href='https://hydra.nixos.org/build/358019430/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358019430/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358019430/step/3/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> <a href='https://hydra.nixos.org/build/357821065'>build 357821065</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-principal-0.5.0</tt> <br /> 
 </li>
 </ul>
 </details>
@@ -44356,6 +45191,54 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065118'>python314Packages.argos-translate-files.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065118/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358065118/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065118/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065128'>python314Packages.argostranslate.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065128/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065128/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065128/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077308'>python314Packages.arviz.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-arviz-plots-1.4.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077308/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077308/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077308/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077307'>build 358077307</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357818857'>python314Packages.astroquery.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -44418,6 +45301,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-moto-5.2.7</tt> <br /> <a href='https://hydra.nixos.org/build/357818947/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357818947/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357818947/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357822942'>build 357822942</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077311'>python314Packages.bambi.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-arviz-plots-1.4.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077311/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077311/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077311/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077307'>build 358077307</a>
 </li>
 </ul>
 </details>
@@ -44662,6 +45559,40 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065405'>python314Packages.cltk.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065405/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065405/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065405/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065428'>python314Packages.clu.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-mwcli-0.0.3</tt> <br /> <a href='https://hydra.nixos.org/build/358065428/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065428/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065428/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358065538'>build 358065538</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-apache-beam-2.77.0</tt> <br /> <a href='https://hydra.nixos.org/build/358065428/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358065428/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065428/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358019953'>build 358019953</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357720866'>python314Packages.conda-package-handling.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -44699,6 +45630,51 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077320'>python314Packages.corner.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-arviz-plots-1.4.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077320/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077320/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077320/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077307'>build 358077307</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065441'>python314Packages.crewai.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065441/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065441/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065441/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077328'>python314Packages.daft.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077328/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077328/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077328/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358020154'>python314Packages.dask-image.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -44707,6 +45683,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020154/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358020154/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358020154/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077324'>python314Packages.databricks-sdk.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077324/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077324/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077324/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
 </li>
 </ul>
 </details>
@@ -44849,6 +45839,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065504'>python314Packages.defeatbeta-api.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065504/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065504/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065504/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358065496'>python314Packages.deltachat.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -44911,6 +45918,26 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-flit-gettext-1.1.0</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065538'>python314Packages.dm-sonnet.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-mwcli-0.0.3</tt> <br /> <a href='https://hydra.nixos.org/build/358065538/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358065538/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065538/step/3/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-apache-beam-2.77.0</tt> <br /> <a href='https://hydra.nixos.org/build/358065538/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065538/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065538/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-mwcli-0.0.3</tt> <br /> 
 </li>
 </ul>
 </details>
@@ -45287,6 +46314,51 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>vtk-9.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358065628/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358065628/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065628/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358021841'>build 358021841</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077378'>python314Packages.fastai.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358077378/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077378/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077378/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077373'>python314Packages.fasttransform.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-plum-dispatch-2.9.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077373/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077373/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077373/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065657'>python314Packages.fireworks-ai.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065657/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065657/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065657/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
 </li>
 </ul>
 </details>
@@ -45860,6 +46932,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065891'>python314Packages.k-diffusion.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065891/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065891/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065891/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067802'>build 358067802</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357723674'>python314Packages.kaldi-active-grammar.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -45894,11 +46983,216 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065936'>python314Packages.kokoro.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065936/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065936/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065936/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077412'>python314Packages.kserve.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-vllm-0.35.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077412/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077412/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077412/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358078113'>build 358078113</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077445'>python314Packages.langchain-aws.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077445/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077445/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077445/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077432'>python314Packages.langchain-classic.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077432/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077432/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077432/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077433'>python314Packages.langchain-community.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077433/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077433/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077433/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077421'>python314Packages.langchain-deepseek.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077421/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077421/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077421/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077422'>python314Packages.langchain-fireworks.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358077422/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358077422/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077422/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077496'>python314Packages.langchain-mongodb.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077496/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077496/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077496/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077460'>python314Packages.langchain-sail.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077460/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077460/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077460/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077480'>python314Packages.langchain-xai.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077480/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077480/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077480/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077497'>python314Packages.langgraph-checkpoint-mongodb.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077497/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077497/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077497/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077499'>python314Packages.langgraph-store-mongodb.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077499/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077499/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077499/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065979'>python314Packages.layoutparser.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065979/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065979/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065979/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358064548'>build 358064548</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358065987'>python314Packages.lerobot.aarch64-linux</a></tt>
 </summary>
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065987/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358065987/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065987/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358065998'>python314Packages.libretranslate.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358065998/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358065998/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065998/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-flask-session-0.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358065998/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358065998/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358065998/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358062817'>build 358062817</a>
 </li>
 </ul>
 </details>
@@ -45990,6 +47284,26 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/357822587/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357822587/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357822587/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357831864'>build 357831864</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/357872198'>python314Packages.llm-sandbox.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-podman-5.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/357872198/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/357872198/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357872198/step/3/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-podman-5.8.0</tt> <br /> 
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-podman-5.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/357870549'>build 357870549</a>
 </li>
 </ul>
 </details>
@@ -46149,11 +47463,129 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066119'>python314Packages.meshtastic.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066119/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066119/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066119/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358064548'>build 358064548</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358066128'>python314Packages.minari.aarch64-linux</a></tt>
 </summary>
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066128/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358066128/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066128/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066849'>build 358066849</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077522'>python314Packages.mkdocs-drawio-exporter.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>npm-lockfile-fix-0.1.1</tt> <br /> <a href='https://hydra.nixos.org/build/358077522/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077522/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077522/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358076287'>build 358076287</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066150'>python314Packages.mlcroissant.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066150/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066150/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066150/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-apache-beam-2.77.0</tt> <br /> <a href='https://hydra.nixos.org/build/358066150/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358066150/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066150/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358019953'>build 358019953</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077515'>python314Packages.mlflow-skinny.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077515/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077515/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077515/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077517'>python314Packages.mlflow-tracing.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077517/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077517/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077517/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077521'>python314Packages.mlflow.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077521/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077521/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077521/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077534'>python314Packages.mmcv.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-test-utils-0.1.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077534/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077534/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077534/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077528'>build 358077528</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077528'>python314Packages.mmengine.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-test-utils-0.1.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077528/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077528/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077528/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -46344,6 +47776,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077561'>python314Packages.nutpie.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-arviz-plots-1.4.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077561/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077561/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077561/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077307'>build 358077307</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358066311'>python314Packages.odc-geo.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -46476,6 +47922,57 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066372'>python314Packages.pandantic.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066372/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066372/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066372/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066369'>python314Packages.pandas-stubs.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066369/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066369/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066369/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066387'>python314Packages.pandera.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066387/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066387/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066387/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357725716'>python314Packages.pandoc-latex-environment.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -46543,6 +48040,23 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>mupdf-1.28.5</tt> <br /> <a href='https://hydra.nixos.org/build/358066396/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358066396/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066396/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066393'>python314Packages.pdfplumber.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066393/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066393/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066393/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
 </li>
 </ul>
 </details>
@@ -46765,6 +48279,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077581'>python314Packages.pymc.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-arviz-plots-1.4.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077581/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077581/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077581/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077307'>build 358077307</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358066550'>python314Packages.pymisp.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -46841,6 +48369,23 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>vtk-9.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358021286/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358021286/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358021286/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358025304'>build 358025304</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066588'>python314Packages.pysbd.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066588/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066588/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066588/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
 </li>
 </ul>
 </details>
@@ -47132,6 +48677,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077607'>python314Packages.sagemaker-mlflow.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-langchain-openai-1.8.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077607/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077607/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077607/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077443'>build 358077443</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358066742'>python314Packages.sanic-testing.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -47197,6 +48756,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066828'>python314Packages.skrl.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066828/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066828/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066828/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358066820'>python314Packages.skytemple-dtef.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -47253,6 +48829,91 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>or-tools-9.15</tt> <br /> <a href='https://hydra.nixos.org/build/358021597/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358021597/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358021597/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358019331'>build 358019331</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066851'>python314Packages.spacy-curated-transformers.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066851/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066851/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066851/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066847'>python314Packages.spacy-loggers.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066847/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066847/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066847/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066849'>python314Packages.spacy-lookups-data.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066849/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066849/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066849/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066859'>python314Packages.spacy-transformers.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066859/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066859/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066859/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066850'>python314Packages.spacy.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066850/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066850/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066850/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
 </li>
 </ul>
 </details>
@@ -47375,6 +49036,48 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077646'>python314Packages.swh-export.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-shared-session-scope-0.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358077646/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077646/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077646/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077642'>build 358077642</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077642'>python314Packages.swh-scheduler.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-shared-session-scope-0.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358077642/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077642/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077642/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077641'>python314Packages.swh-storage.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-shared-session-scope-0.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358077641/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077641/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077641/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077642'>build 358077642</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357729293'>python314Packages.tccbox.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -47383,6 +49086,60 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>tcc-0.9.27-unstable-2026-09-22</tt> <br /> <a href='https://hydra.nixos.org/build/357729293/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/357729293/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357729293/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357748091'>build 357748091</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066974'>python314Packages.tensorflow-datasets.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-mwcli-0.0.3</tt> <br /> <a href='https://hydra.nixos.org/build/358066974/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358066974/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066974/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358065538'>build 358065538</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-apache-beam-2.77.0</tt> <br /> <a href='https://hydra.nixos.org/build/358066974/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066974/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066974/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-mwcli-0.0.3</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066982'>python314Packages.textacy.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066982/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066982/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066982/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358066980'>python314Packages.textnets.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358066980/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358066980/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358066980/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020009'>build 358020009</a>
 </li>
 </ul>
 </details>
@@ -47446,6 +49203,37 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077649'>python314Packages.torchrl.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358077649/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077649/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077649/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067026'>python314Packages.translatehtml.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067026/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067026/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067026/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357729620'>python314Packages.trezor.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -47471,6 +49259,23 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-typecode-libmagic-21.5.31</tt> <br /> <a href='https://hydra.nixos.org/build/357729705/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357729705/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357729705/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357729704'>build 357729704</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067068'>python314Packages.unstructured.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067068/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067068/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067068/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
 </li>
 </ul>
 </details>
@@ -47553,6 +49358,23 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-permissionedforms-0.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021843/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358021843/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358021843/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067084'>python314Packages.wandb.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067084/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067084/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067084/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358020910'>build 358020910</a>
 </li>
 </ul>
 </details>
@@ -47695,6 +49517,48 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.15-aiocoap-0.4.17</tt> <br /> <a href='https://hydra.nixos.org/build/357730861/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/357730861/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/357730861/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357730855'>build 357730855</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077674'>python315Packages.amaranth-boards.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077674/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077674/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077674/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077679'>python315Packages.amaranth-soc.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077679/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077679/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077679/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077673'>python315Packages.amaranth.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077673/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077673/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077673/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
 </li>
 </ul>
 </details>
@@ -47919,6 +49783,20 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.15-pyqt6-6.11.0</tt> <br /> <a href='https://hydra.nixos.org/build/358067179/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358067179/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067179/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077698'>python315Packages.edalize.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077698/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077698/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077698/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
 </li>
 </ul>
 </details>
@@ -48179,6 +50057,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.15-sip-4.19.25</tt> <br /> <a href='https://hydra.nixos.org/build/357736767'>build 357736767</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077713'>python315Packages.luna-soc.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077713/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077713/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077713/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077714'>python315Packages.luna-usb.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>yosys-0.72</tt> <br /> <a href='https://hydra.nixos.org/build/358077714/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077714/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077714/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077754'>build 358077754</a>
 </li>
 </ul>
 </details>
@@ -49687,6 +51593,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077763'>qui.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>qui-web-1.40.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077763/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077763/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077763/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357830247'>qutebrowser.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -50258,6 +52178,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067525'>smbcrawler.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067525/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067525/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067525/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358021726'>build 358021726</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357901627'>sogo.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -50388,6 +52325,34 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-discogs-client-2.10</tt> <br /> 
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077923'>swh.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-pytest-shared-session-scope-0.5.2</tt> <br /> <a href='https://hydra.nixos.org/build/358077923/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077923/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077923/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077642'>build 358077642</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077938'>sylkserver.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-cement-3.0.16</tt> <br /> <a href='https://hydra.nixos.org/build/358077938/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077938/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077938/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -51681,6 +53646,20 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077990'>tests.home-assistant-components.ridwell.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-aioridwell-2025.09.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077990/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077990/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077990/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077278'>build 358077278</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358024327'>tests.home-assistant-components.rmvtransport.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -51757,6 +53736,20 @@ Built for evals:
 </li>
 <li>
 <b>=> Failed</b> <tt>python3.14-pyseventeentrack-1.2.0</tt> <br /> <a href='https://hydra.nixos.org/build/358024475/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358024475/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358024475/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358077989'>tests.home-assistant-components.simplisafe.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-simplisafe-python-2026.09.0</tt> <br /> <a href='https://hydra.nixos.org/build/358077989/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358077989/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358077989/step/1/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358077614'>build 358077614</a>
 </li>
 </ul>
 </details>
@@ -52236,6 +54229,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067766'>tocpdf.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067766/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067766/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067766/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066393'>build 358066393</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-tables-3.11.1</tt> <br /> <a href='https://hydra.nixos.org/build/358061849'>build 358061849</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358067765'>tone.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -52275,6 +54285,26 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>castxml-0.7.0</tt> <br /> <a href='https://hydra.nixos.org/build/358067800/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358067800/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067800/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358067802'>tts.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067802/step/3/log'>log</a>, <a href='https://hydra.nixos.org/build/358067802/step/3/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067802/step/3/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/358066851'>build 358066851</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-jamo-0.4.1</tt> <br /> <a href='https://hydra.nixos.org/build/358067802/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358067802/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067802/step/2/log/tail'>tail</a>, <a href='https://hydra.nixos.org/build/357821169'>build 357821169</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-moviepy-2.2.1</tt> <br /> 
 </li>
 </ul>
 </details>
@@ -52457,11 +54487,39 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358078082'>vacask.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>openvaf-24.0.2</tt> <br /> <a href='https://hydra.nixos.org/build/358078082/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358078082/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358078082/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/358067840'>vcmi.aarch64-linux</a></tt>
 </summary>
 <ul>
 <li>
 <b>=> Failed</b> <tt>gnustep-base-1.29.0</tt> <br /> <a href='https://hydra.nixos.org/build/358067840/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358067840/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358067840/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358078100'>vikunja-desktop.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>vikunja-frontend-2.9.1</tt> <br /> <a href='https://hydra.nixos.org/build/358078100/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358078100/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358078100/step/1/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -52590,6 +54648,23 @@ Built for evals:
 <tr>
 <td>
 <details><summary>
+<tt><a href='https://hydra.nixos.org/build/358078141'>weblate.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>python3.14-drf-standardized-errors-0.16.0</tt> <br /> <a href='https://hydra.nixos.org/build/358078141/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358078141/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358078141/step/2/log/tail'>tail</a>
+</li>
+<li>
+<b>=> Failed</b> <tt>python3.14-google-cloud-error-reporting-1.17.0</tt> <br /> <a href='https://hydra.nixos.org/build/358078141/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358078141/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358078141/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
 <tt><a href='https://hydra.nixos.org/build/357901871'>whisper-cpp-vulkan.aarch64-linux</a></tt>
 </summary>
 <ul>
@@ -52698,6 +54773,36 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358076002'>aider-chat-full.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076000'>aider-chat-with-bedrock.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076005'>aider-chat-with-browser.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076012'>aider-chat-with-help.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076009'>aider-chat-with-playwright.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/358016835'>alive2.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -52717,6 +54822,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357676617'>amp.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076025'>anki.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -52951,6 +55062,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357678369'>bkt.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076095'>blink-qt.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -53268,6 +55385,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358076261'>datadog-pup.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357869478'>datatrove.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -53454,6 +55577,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358062155'>envoy.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357807599'>ete-unwrapped.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -53515,6 +55644,18 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357684077'>ffmpeg-livepeer.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076382'>firebase-tools.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358062192'>firefox-devedition-unwrapped.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -53839,6 +55980,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357688232'>grabserial.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076470'>gradient.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -56406,6 +58553,30 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358076588'>hyprlandPlugins.hyprgrass.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076596'>hyprlandPlugins.hyprsplit.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076601'>hyprlandPlugins.hyprtasking.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076611'>hyprlandPlugins.imgborders.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357895658'>iam-policy-json-to-terraform.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -56455,6 +58626,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358062649'>interactive-html-bom-inti-cmnb.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076629'>interactive-html-bom.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -56646,6 +58823,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/357811536'>kube-hunter.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357700421'>kube-score.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -56665,6 +58848,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358017932'>ladybird.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358076690'>lasuite-docs.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -57726,6 +59915,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358076959'>nix-du.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357871118'>nix-serve-ng.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -57733,6 +59928,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357707493'>nix-weather.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077031'>nixd.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -58470,6 +60671,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077278'>python314Packages.aioridwell.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357719252'>python314Packages.aiorpcx.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -58548,6 +60755,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077307'>python314Packages.arviz-plots.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357719825'>python314Packages.asgineer.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -58561,6 +60774,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357720135'>python314Packages.babeltrace2.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/357819260'>python314Packages.bash-kernel.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -58926,6 +61145,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077389'>python314Packages.firedrake.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357821020'>python314Packages.fitbit-web-api.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -59166,6 +61391,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077411'>python314Packages.jupysql.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357822081'>python314Packages.jupyter-cache.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -59197,6 +61428,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357723764'>python314Packages.lammps.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077443'>python314Packages.langchain-openai.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -60210,6 +62447,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077614'>python314Packages.simplisafe-python.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357826415'>python314Packages.skoda-public-api.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -60493,6 +62736,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357730356'>python314Packages.virtual-glob.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077656'>python314Packages.vllm.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -62112,6 +64361,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358077754'>python315Packages.yosys.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357737934'>python315Packages.zxcvbn-rs-py.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -62323,6 +64578,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357739469'>rsstail-py.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077806'>rtl.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -62569,6 +64830,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357742402'>snouty.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077886'>snowflake-cli.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -62856,6 +65123,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358078035'>tftui.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/357747928'>tg-archive.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -63114,6 +65387,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<tt><a href='https://hydra.nixos.org/build/358078091'>victoriametrics.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
 <tt><a href='https://hydra.nixos.org/build/358067853'>vidcutter.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
@@ -63121,6 +65400,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357750343'>vimiv-qt.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358078113'>vllm.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -63151,6 +65436,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358025312'>vtk_9_5.aarch64-linux</a></tt>
+</td>
+<td>Failed</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358068153'>vtk_9_6.aarch64-linux</a></tt>
 </td>
 <td>Failed</td>
 </tr>
@@ -63325,6 +65616,12 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358062741'>kilo.aarch64-linux</a></tt>
+</td>
+<td>Output size limit exceeded</td>
+</tr>
+<tr>
+<td>
+<tt><a href='https://hydra.nixos.org/build/358077563'>python314Packages.osxphotos.aarch64-linux</a></tt>
 </td>
 <td>Output size limit exceeded</td>
 </tr>
@@ -104874,7 +107171,7 @@ Built for evals:
 ### Still queued
 
 
-<details><summary>2562 issues</summary>
+<details><summary>1576 issues</summary>
 <table>
 <thead><tr>
 <th>job</th>
@@ -104904,31 +107201,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358075995'>aba.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061496'>aclpubcheck.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358075998'>actual-client.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358075996'>actual-client.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -104939,63 +107215,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076021'>affine-bin.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076019'>affine.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076023'>affine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076002'>aider-chat-full.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076000'>aider-chat-with-bedrock.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076005'>aider-chat-with-browser.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076012'>aider-chat-with-help.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076009'>aider-chat-with-playwright.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358075999'>aider-chat.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105010,20 +107230,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357804620'>aks-mcp-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061528'>alpaca.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076017'>alps.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105051,42 +107257,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076031'>android-mic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076029'>android-mic.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357804534'>animatch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076037'>anki-bin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076026'>anki-sync-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076025'>anki.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105114,24 +107285,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076032'>antares.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076034'>antimatter-dimensions.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076038'>antimatter-dimensions.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105163,13 +107320,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076036'>aonsoku.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357804612'>apio.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -105191,35 +107341,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076049'>appimageupdate-qt.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076046'>appimageupdate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076050'>appium-inspector.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076044'>appium-inspector.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076051'>appvm.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105233,31 +107355,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076053'>ardopc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076056'>arf.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076052'>ariang-native.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076054'>ariang-native.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105290,20 +107391,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357804777'>ataripp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076061'>atkinson-monolegible.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076064'>attic-client.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105359,13 +107446,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358016891'>authentik.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357804848'>autoPatchcilHook.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -105402,13 +107482,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357804877'>awk-language-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076067'>aws-sam-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105471,13 +107544,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076070'>bai-jamjuree-font.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805103'>baobab.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -105485,28 +107551,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076071'>baresip.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805115'>basiliskii.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076073'>bazaar.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076077'>bbot.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105604,13 +107649,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076078'>bibata-caelestia.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805286'>bibtex-tidy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -105632,24 +107670,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076083'>bitbake-language-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076088'>bitfocus-companion.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076087'>bitfocus-companion.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105660,24 +107684,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076084'>bitwarden-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076081'>bitwarden-directory-connector.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076090'>bitwarden-directory-connector.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105709,31 +107719,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076093'>blink-electron.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076095'>blink-qt.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076097'>blockbench.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076098'>blockbench.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105793,21 +107782,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076103'>breaktimer.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805470'>broken-sword-25.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357805491'>browsr.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105821,24 +107796,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076106'>bruno.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076105'>bs-manager.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076104'>bs-manager.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105850,34 +107811,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357805524'>budgie-gsettings-overrides.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076107'>buildbox.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076108'>buildstream.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076109'>bundix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076114'>bustle.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -105898,27 +107831,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076118'>cached-nix-shell.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076124'>cachix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076128'>caelestia-shell.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805655'>camset.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -105930,13 +107842,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076125'>camunda-modeler.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -105954,42 +107859,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076129'>caprine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076135'>cardwire.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076130'>cargo-binstall.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805703'>cargo-typify.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076142'>cargo-zigbuild.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358017028'>cartography.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106010,20 +107880,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076138'>catppuccin-cursors.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076139'>catppuccin-sddm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805771'>cdk8s-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106032,13 +107888,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357805815'>certbot-full.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061761'>cgt-calc.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106073,13 +107922,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076149'>chatd.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076150'>cheating-daddy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106087,24 +107929,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076148'>cheating-daddy.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076145'>cherry-studio.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076144'>cherry-studio.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -106143,27 +107971,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076156'>circt.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076154'>citations.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076155'>clairvoyant.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357805939'>claude-code-router.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106186,13 +107993,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357806003'>cloudgoat.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076159'>cloudlog.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106262,28 +108062,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076161'>colmena.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076162'>comma.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806204'>commitlint.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076165'>common-updater-scripts.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106311,20 +108090,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076170'>constrict.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061849'>contact.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806259'>context7-mcp.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106333,13 +108098,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357806257'>contrast.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061861'>convertx.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106374,497 +108132,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076185'>cosmic-app-library.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076187'>cosmic-app-library.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076180'>cosmic-applets.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076172'>cosmic-applets.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076204'>cosmic-bg.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076173'>cosmic-comp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076203'>cosmic-comp.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076178'>cosmic-design-demo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076176'>cosmic-edit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076175'>cosmic-edit.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076216'>cosmic-ext-applet-caffeine.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076241'>cosmic-ext-applet-caffeine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076174'>cosmic-ext-applet-external-monitor-brightness.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076181'>cosmic-ext-applet-mare-player.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076190'>cosmic-ext-applet-mare-player.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076186'>cosmic-ext-applet-minimon.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076182'>cosmic-ext-applet-minimon.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076179'>cosmic-ext-applet-privacy-indicator.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076188'>cosmic-ext-applet-privacy-indicator.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076183'>cosmic-ext-applet-sysinfo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076194'>cosmic-ext-applet-sysinfo.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076199'>cosmic-ext-applet-weather.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076219'>cosmic-ext-applet-weather.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076213'>cosmic-ext-applet-workspace-icons.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076200'>cosmic-ext-applet-workspace-icons.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076218'>cosmic-ext-calculator.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076191'>cosmic-ext-calculator.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076193'>cosmic-ext-tweaks.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076217'>cosmic-ext-tweaks.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076225'>cosmic-files.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076192'>cosmic-files.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076198'>cosmic-greeter.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076197'>cosmic-greeter.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076195'>cosmic-icons.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076233'>cosmic-idle.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076234'>cosmic-idle.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076242'>cosmic-initial-setup.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076205'>cosmic-initial-setup.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076206'>cosmic-launcher.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076201'>cosmic-launcher.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076202'>cosmic-monitor.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076239'>cosmic-monitor.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076226'>cosmic-notifications.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076208'>cosmic-notifications.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076207'>cosmic-osd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076209'>cosmic-osd.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076221'>cosmic-osk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076210'>cosmic-osk.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076211'>cosmic-panel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076222'>cosmic-panel.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076212'>cosmic-player.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076220'>cosmic-player.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076214'>cosmic-randr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076227'>cosmic-reader.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076246'>cosmic-reader.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076250'>cosmic-screenshot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076228'>cosmic-session.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076251'>cosmic-settings-daemon.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076223'>cosmic-settings.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076249'>cosmic-store.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076238'>cosmic-store.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076229'>cosmic-term.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076240'>cosmic-term.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076230'>cosmic-theme-bundles.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076243'>cosmic-viewer.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076237'>cosmic-viewer.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076235'>cosmic-workspaces-epoch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076245'>cosmic-workspaces-epoch.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806390'>cqlsh-rs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076244'>crate2nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358061882'>crewai.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -106899,13 +108167,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076255'>curtail.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806483'>cutecapture.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106927,13 +108188,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076263'>cynthion.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806523'>czkawka-full.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -106949,34 +108203,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357806543'>darkradiant.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076335'>darwin.linux-builder-vz.aarch64-darwin</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-darwin</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076341'>darwin.linux-builder.aarch64-darwin</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-darwin</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076261'>datadog-pup.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076258'>dataform.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107032,24 +108258,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076266'>deezer-enhanced.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076265'>deltachat-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076268'>deltachat-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -107074,28 +108286,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076271'>devenv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806691'>devpod-desktop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076270'>dhall-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076272'>dhall-nixpkgs.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107116,13 +108307,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/357895328'>digikam.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806739'>dippi.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107131,13 +108315,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357806757'>discord-rich-presence-plex.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076279'>disko.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107193,13 +108370,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076282'>dopamine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357806896'>dotnet-ef.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107235,20 +108405,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076288'>drawio-headless.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076287'>drawio.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807200'>dreamweb.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107263,13 +108419,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076292'>dub-to-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807229'>dumpyara.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107277,28 +108426,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076293'>duperemove.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358017224'>dvc-with-remotes.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807243'>dvd-slideshow.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076296'>dydisnix.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107333,13 +108461,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076298'>ecs-agent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807333'>eddie.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107348,13 +108469,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357755968'>edmarketconnector.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076342'>ejabberd.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107382,41 +108496,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076331'>electron-bin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076308'>electron-chromedriver.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076311'>electron-chromedriver_43.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076305'>electron-chromedriver_44.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076307'>electron-chromedriver_45.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076309'>electron-fiddle.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107424,28 +108503,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076337'>electron-fiddle.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076300'>electron.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076301'>electron.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076333'>electron_43-bin.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107459,35 +108517,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076312'>electron_43.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076324'>electron_44-bin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076318'>electron_44.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076328'>electron_44.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076332'>electron_45-bin.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107501,24 +108531,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076322'>electron_45.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076330'>element-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076336'>element-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -107593,13 +108609,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357807449'>elmPackages.elm-xref.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076339'>elogind.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107697,20 +108706,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076343'>enroll.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076346'>enroll.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807595'>ente-auth.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107719,20 +108714,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358076344'>ente-desktop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076348'>ente-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062155'>envoy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107750,13 +108731,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076347'>equibop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -107781,20 +108755,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076351'>eudev.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076352'>evcc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807607'>evelens.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107809,31 +108769,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076356'>exa-agent-skills.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807629'>exabgp.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076357'>examine.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076358'>examine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -107844,24 +108783,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076364'>exercise-timer.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076362'>expresslrs-configurator.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076363'>expresslrs-configurator.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -107921,13 +108846,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076366'>fcast-receiver.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807815'>feather.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -107943,20 +108861,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358076369'>feishin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076370'>feishin.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076371'>fence.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -107991,13 +108895,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076377'>figma-linux.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076374'>filen-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -108005,28 +108902,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076375'>filen-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076376'>find-billy.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357807930'>fira-math.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076382'>firebase-tools.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108041,13 +108917,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357808001'>firefly-iii.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062192'>firefox-devedition-unwrapped.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108072,13 +108941,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076384'>flaci.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -108152,13 +109014,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076386'>flrig.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808131'>flyspray.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -108194,28 +109049,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076396'>folia-major.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076391'>folo.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808098'>font-manager.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076389'>font-smc-anjalioldlipi.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108229,35 +109063,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076393'>forecast.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076395'>forecast.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076402'>frama-c-gui.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076401'>frama-c-gui.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076398'>frankenphp.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108275,13 +109081,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076405'>freetube.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -108327,13 +109126,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076415'>ftb-app.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808216'>fteqw.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -108342,27 +109134,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/358076406'>fusesoc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076408'>fusesoc.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076414'>fusioninventory-agent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076409'>fx-sh.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108390,28 +109161,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076416'>gardendevd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808281'>garm-reconcile.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076422'>gclient2nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076418'>gcs.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108453,13 +109203,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076425'>getsploit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808459'>ggshield.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -108475,13 +109218,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357808396'>gh-gonest.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076426'>ghdorker.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108579,35 +109315,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076430'>github-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076436'>gitify.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076433'>gitify.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076449'>gitlab.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076434'>gitlabform.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108628,27 +109336,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076442'>glasgow.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076453'>glitchtip.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076440'>glpi-agent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357756731'>gmic-qt.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -108656,21 +109343,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076443'>gnome-decoder.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357808649'>gnome-extensions-app.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076448'>gnome-frog.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108685,13 +109358,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357808704'>gnome-obfuscate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076446'>gnome-secrets.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108713,20 +109379,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357808751'>gns3-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076450'>gnucash.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076456'>go-hass-agent.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -108761,178 +109413,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358062381'>godotPackages.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062380'>godotPackages_4.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062396'>godotPackages_4_3.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062388'>godotPackages_4_3.export-template.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062410'>godotPackages_4_3.godot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062416'>godotPackages_4_4.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062391'>godotPackages_4_4.export-template.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062399'>godotPackages_4_5.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062404'>godotPackages_4_5.export-template.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062402'>godotPackages_4_5.godot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062421'>godotPackages_4_6.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062407'>godotPackages_4_6.export-template.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062427'>godotPackages_4_6.godot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062417'>godotPackages_4_7.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062441'>godotPackages_4_8.export-template-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062472'>godotPackages_4_8.export-template.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062426'>godotPackages_4_8.godot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062436'>godot_4_3.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062443'>godot_4_5.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062447'>godot_4_6.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062457'>godot_4_8.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076458'>gogcli.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076459'>goldendict-ng.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076463'>gomuks-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076468'>gomuks-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -108943,31 +109427,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076466'>goofcord.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076462'>google-chat-linux.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076469'>google-chat-linux.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076464'>goose-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -108985,24 +109448,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076470'>gradient.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076474'>graphest.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076472'>graphest.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -109034,13 +109483,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076477'>greenlight-stream.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357809208'>greenlight.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109059,27 +109501,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076479'>gridtracker2.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076478'>grimblast.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076480'>grimoire-deadlock.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -109132,77 +109553,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076483'>harlequin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357688825'>haskell.compiler.ghcHEAD.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688822'>haskell.compiler.native-bignum.ghc914.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688823'>haskell.compiler.native-bignum.ghc9141.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688824'>haskell.compiler.native-bignum.ghc9142.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688834'>haskell.compiler.native-bignum.ghc94.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688835'>haskell.compiler.native-bignum.ghc948.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688842'>haskell.compiler.native-bignum.ghc96.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688843'>haskell.compiler.native-bignum.ghc967.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688831'>haskell.compiler.native-bignum.ghc98.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688832'>haskell.compiler.native-bignum.ghc984.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109258,48 +109609,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076490'>haskellPackages.cabal2nix-unstable.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076489'>haskellPackages.cachix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076493'>haskellPackages.cli-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076496'>haskellPackages.dhall-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076497'>haskellPackages.dhall-nixpkgs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076498'>haskellPackages.distribution-nixpkgs-unstable.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357809308'>haskellPackages.elerea-sdl.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109328,77 +109637,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076513'>haskellPackages.hercules-ci-agent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076517'>haskellPackages.hercules-ci-cli.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076509'>haskellPackages.hercules-ci-cnix-expr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076507'>haskellPackages.hercules-ci-cnix-store.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076515'>haskellPackages.hnix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076518'>haskellPackages.language-nix-unstable.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076521'>haskellPackages.nix-paths.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076526'>haskellPackages.nix-thunk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076529'>haskellPackages.nvfetcher.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357809401'>haskellPackages.tomato-rubato-openal.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076530'>haskellPackages.update-nix-fetchgit.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109412,45 +109651,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076537'>hci.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076541'>hdrop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076539'>headlamp.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076536'>headlamp.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076542'>headscale.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076538'>headset.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -109468,13 +109672,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076551'>hercules-ci-agent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076549'>heroic-unwrapped.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109482,24 +109679,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076552'>heroic-unwrapped.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076550'>heroic.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076553'>heroic.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -109608,13 +109791,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076554'>home-assistant-custom-lovelace-modules.toothbrush-card.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357809768'>home-assistant-custom-lovelace-modules.versatile-thermostat-ui-card.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109630,20 +109806,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357809790'>home-assistant-themes.material-you-theme.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076561'>home-manager.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076555'>homebox.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109671,175 +109833,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076563'>httptoolkit.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076584'>humanbound.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076565'>hydra-ad-hoc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076566'>hydra-builder.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357809872'>hydra-check.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076568'>hydra-evaluator.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076567'>hydra-queue-runner.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076570'>hydra-ws.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076623'>hydra.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076577'>hyprcursor.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076579'>hyprland.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076589'>hyprlandPlugins.borders-plus-plus.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076595'>hyprlandPlugins.csgo-vulkan-fix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076602'>hyprlandPlugins.hy3.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076614'>hyprlandPlugins.hypr-darkwindow.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076600'>hyprlandPlugins.hypr-dynamic-cursors.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076585'>hyprlandPlugins.hyprbars.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076583'>hyprlandPlugins.hyprfocus.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076588'>hyprlandPlugins.hyprgrass.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076586'>hyprlandPlugins.hyprspace.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076596'>hyprlandPlugins.hyprsplit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076601'>hyprlandPlugins.hyprtasking.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076611'>hyprlandPlugins.imgborders.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076617'>hyprlauncher.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076608'>hyprmoncfg.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109854,34 +109848,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357809982'>hyprquickframe.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076615'>hyprscreenshot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076612'>hyprshade.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076603'>hyprshell.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076613'>hyprshot.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109993,13 +109959,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076621'>iloader.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357810077'>image_optim.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110007,21 +109966,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076627'>imposm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357810151'>inochi-session.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076629'>interactive-html-bom.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -110126,24 +110071,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076632'>iotas.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076631'>iptvnator.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076637'>iptvnator.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110154,13 +110085,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076636'>isabelle-components.isabelle-linter.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076633'>isabelle.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110168,24 +110092,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076635'>isabelle.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357810265'>isd.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076638'>ivpn-ui.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110252,13 +110162,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076640'>joplin-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357810425'>json-diff.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110280,20 +110183,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076643'>just.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076645'>kabeljau.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357810455'>kalamine.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110308,24 +110197,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076653'>kanboard.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076652'>kando.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076650'>kando.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110602,34 +110477,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076656'>keycloak.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076658'>ki-ng.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062748'>kirocrew.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076660'>kitty-themes.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357811361'>klayout.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110686,20 +110533,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076664'>kodiPackages.arteplussept.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076668'>kodiPackages.upnext.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357811491'>kontainer.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110711,13 +110544,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076670'>kopia-ui.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110735,38 +110561,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/357811579'>krr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357811536'>kube-hunter.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076673'>kubebuilder.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076672'>kuro.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076674'>kuro.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110784,35 +110582,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076690'>lasuite-docs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076678'>lasuite-drive.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076683'>lasuite-meet.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357758834'>latexml-oxide.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076686'>lavacli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -110823,13 +110593,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076685'>legcord.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -110868,20 +110631,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076691'>libcircle.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076681'>libcosmicAppHook.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357811718'>liberation-circuit.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -110889,28 +110638,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076688'>libgit2_2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357811722'>libgtkflow4.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076694'>libnixxml.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076698'>librelane.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -110952,104 +110680,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358062817'>libretranslate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076723'>libretro.gpsp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076699'>libretro.parallel-n64.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076703'>libretro.vice-x128.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076713'>libretro.vice-x64.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076706'>libretro.vice-x64dtv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076718'>libretro.vice-x64sc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076704'>libretro.vice-xcbm2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076707'>libretro.vice-xcbm5x0.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076709'>libretro.vice-xpet.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076708'>libretro.vice-xplus4.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076716'>libretro.vice-xscpu64.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076727'>libretro.vice-xvic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076719'>libretro.virtualjaguar.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358062821'>librewolf-unwrapped.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111065,13 +110695,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357812008'>libsForQt5.qtforkawesome.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076728'>libudev-nihil.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111099,76 +110722,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076730'>linuxKernel.packages.linux_6_1.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076732'>linuxKernel.packages.linux_6_12.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076733'>linuxKernel.packages.linux_6_18.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076736'>linuxKernel.packages.linux_6_6.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076738'>linuxKernel.packages.linux_7_3.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076740'>linuxKernel.packages.linux_7_4.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076745'>linuxPackages.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358018677'>linuxPackages_custom_tinyconfig_kernel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076748'>linuxPackages_latest.nvidia_x11_vulkan_beta_open.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076797'>liquidsoap.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357812164'>liquidwar5.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111184,160 +110737,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357812166'>lite.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358018695'>litellm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076753'>livekit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076793'>lixPackageSets.git.nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076760'>lixPackageSets.git.nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076757'>lixPackageSets.git.nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076758'>lixPackageSets.git.nixpkgs-reviewFull.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076783'>lixPackageSets.latest.nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076770'>lixPackageSets.latest.nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076769'>lixPackageSets.latest.nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076777'>lixPackageSets.latest.nixpkgs-reviewFull.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076780'>lixPackageSets.lix_2_95.nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076816'>lixPackageSets.lix_2_95.nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076779'>lixPackageSets.lix_2_95.nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076812'>lixPackageSets.lix_2_95.nixpkgs-reviewFull.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076782'>lixPackageSets.lix_2_96.nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076787'>lixPackageSets.lix_2_96.nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076790'>lixPackageSets.lix_2_96.nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076791'>lixPackageSets.lix_2_96.nixpkgs-reviewFull.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076795'>lixPackageSets.stable.nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076817'>lixPackageSets.stable.nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076801'>lixPackageSets.stable.nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076813'>lixPackageSets.stable.nixpkgs-reviewFull.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111372,13 +110771,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/357703377'>llvmPackages_19.mlir.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357703386'>llvmPackages_20.clang-manpages.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111386,35 +110778,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/357703415'>llvmPackages_20.llvm-manpages.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357703420'>llvmPackages_20.mlir.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357703426'>llvmPackages_21.clang-manpages.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357703470'>llvmPackages_21.llvm-manpages.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357703504'>llvmPackages_22.clang-manpages.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111449,13 +110813,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076821'>logseq-og.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076823'>logseq.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111463,28 +110820,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076820'>logseq.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076826'>logseq_2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076825'>logseq_2.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076828'>lon.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111498,24 +110834,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076831'>lorem.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076833'>losslesscut.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076832'>losslesscut.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -111533,84 +110855,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076834'>lua51Packages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076839'>lua51Packages.rustaceanvim.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076838'>lua52Packages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076845'>lua53Packages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076847'>lua54Packages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076851'>lua55Packages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076854'>luajitPackages.luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357812625'>luajitPackages.lux-lua.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076869'>luajitPackages.rustaceanvim.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076856'>luarocks-nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076866'>luarocks-packages-updater.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076858'>luciole.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111631,31 +110876,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076868'>lux-cli.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076864'>lux-cli.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076867'>lx-music-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076870'>lx-music-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -111715,13 +110939,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076871'>mailspring.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357812749'>mainsail.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111771,13 +110988,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076876'>markdown2html-converter.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357812870'>markdownlint-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111792,24 +111002,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358063594'>markitdown-mcp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076877'>marktext.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076878'>marktext.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -111883,28 +111079,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076884'>mattermost-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357812983'>maubot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076879'>mautrix-whatsapp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076889'>mavproxy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -111925,13 +111100,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076887'>mcp-searxng.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813009'>mcpelauncher-ui-qt.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -111946,42 +111114,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076890'>mcy.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076894'>mdbook-graphviz.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076897'>mdschema.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813119'>mesh-llm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358063643'>meshtastic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076901'>mesonlsp.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -112002,13 +111135,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076902'>mindustry-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813171'>minidlna.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112023,20 +111149,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076905'>miro.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076906'>miro.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813250'>mkchromecast.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112044,21 +111156,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076915'>mlflow-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813242'>mma.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076910'>mnemosyne.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -112184,13 +111282,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076917'>mpifileutils.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813438'>mpvScripts.autosub.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112261,13 +111352,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076923'>mullvad-vpn.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813500'>multivnc.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112282,31 +111366,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076921'>musescore-evolution.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076922'>musescore-evolution.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076924'>musicfree-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076925'>musicfree-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -112352,13 +111415,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076927'>nam-shub-of-enki.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813582'>nanosaur.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112394,13 +111450,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076930'>netboxPlugins.netbox-config-backup.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813751'>netcap.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -112422,24 +111471,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076931'>nethack-3d.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358076933'>netron.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076935'>netron.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -112485,168 +111520,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358076937'>niks3.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076938'>nil.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076963'>nim_lk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357813860'>nippon-safes-inc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076946'>nix-bundle.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076954'>nix-direnv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076959'>nix-du.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076951'>nix-eval-jobs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076971'>nix-fast-build.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076956'>nix-forecast.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076961'>nix-heuristic-gc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076964'>nix-index.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076969'>nix-init.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076972'>nix-init.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076976'>nix-inspect.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077002'>nix-pin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076980'>nix-plugins.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077000'>nix-prefetch-docker.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076981'>nix-prefetch-github.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076975'>nix-prefetch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076988'>nix-required-mounts.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076998'>nix-scheduler-hook.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076991'>nix-serve.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076992'>nix-template.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -112657,251 +111531,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076995'>nix-tour.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077006'>nix-unit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076999'>nix-update.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077007'>nix-visualize.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077042'>nix-web.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358076947'>nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077085'>nixStatic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077043'>nixVersions.git.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077040'>nixVersions.latest.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077020'>nixVersions.nix_2_34.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077021'>nixVersions.nix_2_35.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077041'>nixVersions.nix_2_36.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077024'>nixVersions.stable.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077054'>nixbit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077048'>nixci.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077031'>nixd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077037'>nixf-diagnose.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077034'>nixf.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077047'>nixos-anywhere.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077046'>nixos-generators.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077090'>nixos-install-tools.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077049'>nixos-option.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077052'>nixos-rebuild.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077055'>nixos-shell.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077078'>nixpkgs-hammering.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077079'>nixpkgs-manual.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077064'>nixpkgs-review.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077071'>nixpkgs-reviewFull.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077074'>nixseparatedebuginfod2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077070'>nixt.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077077'>nixtamal.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077083'>nixtract.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077089'>noctalia-greeter.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077097'>noctalia.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077093'>noctalia.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -112940,42 +111569,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077099'>notion-electron.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077103'>novalist.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077109'>novalist.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077102'>npb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077111'>npc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077110'>npins.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -112996,21 +111590,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077112'>nps.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814081'>ntfy-sh.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077117'>nuget-to-json.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113024,70 +111604,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077122'>numcpp.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077119'>nurl.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077127'>nvfetcher.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077126'>nwg-panel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814084'>nwjs-sdk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077128'>nzbhydra2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077130'>oboete.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077131'>oboete.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077136'>obs-studio-plugins.obs-backgroundremoval.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077134'>obs-studio-plugins.obs-studio-exporter.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113199,13 +111716,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077137'>oelint-adv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814409'>offat.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113241,20 +111751,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077143'>omnix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077141'>onagre.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814528'>oneanime.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113263,27 +111759,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357760711'>onyx.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077146'>open-scq30.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077145'>open-scq30.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077160'>open-suite.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113332,13 +111807,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077148'>openfortivpn-webview.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814559'>openhack.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113361,13 +111829,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357814660'>openrefine.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077151'>openroad.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113402,20 +111863,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077157'>opentofu.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077159'>openur-ffmpeg.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814715'>openvswitch-dpdk.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113444,13 +111891,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358064542'>owocr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357814788'>oxicloud.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113459,13 +111899,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357814791'>oxidezap.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077164'>oxlint.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113487,20 +111920,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357814822'>palettum.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358064548'>pandera.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077162'>pandoc-drawio-filter.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113542,48 +111961,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077174'>papermc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077166'>papermcServers.papermc-1_21_11.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077184'>papermcServers.papermc-26_3.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077182'>papermcServers.papermc-26_4.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077175'>papermcServers.papermc-26_4_1.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077169'>papermcServers.papermc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357815001'>paratest.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113612,13 +111989,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077190'>parula.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077192'>paseo-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113626,28 +111996,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077189'>paseo-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077191'>paseo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357815065'>pattypan.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077194'>pawn-appetit.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -113675,13 +112024,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077197'>pear-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357815125'>pelican-panel.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113693,34 +112035,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077199'>penpot-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077203'>perfetto-sdk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077205'>perfetto.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077202'>perfetto.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -113753,20 +112067,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357815172'>perlPackages.WxGLCanvas.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358019438'>pgadmin4-desktopmode.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358019430'>pgadmin4.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -114410,34 +112710,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077209'>picgo.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077208'>pimsync.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077210'>pineconemc-unwrapped.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077212'>pineconemc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357816977'>pingus.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -114473,13 +112745,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077219'>pkgsRocm.chatd.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357817941'>pleroma.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -114508,24 +112773,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077237'>pocket-casts.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077239'>podman-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077238'>podman-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -114543,42 +112794,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077243'>pop-launcher.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357817700'>postfixadmin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077247'>postgresql16Packages.timescaledb-apache.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077248'>postgresql17Packages.timescaledb-apache.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077253'>postgresql18Packages.timescaledb-apache.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077255'>postgresqlPackages.timescaledb-apache.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -114606,13 +112822,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077260'>prefetch-swiftpm-deps.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357817810'>prettier-d-slim.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -114621,20 +112830,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357817808'>prettierd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077262'>prismlauncher-unwrapped.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077263'>prismlauncher.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -114680,20 +112875,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077264'>proton-pass.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077268'>protonmail-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -114837,13 +113018,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077272'>python314Packages.aioairq.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357818170'>python314Packages.aioanylist.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -114893,21 +113067,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077279'>python314Packages.aiopulse.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357818482'>python314Packages.aiopvapi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077278'>python314Packages.aioridwell.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -114929,13 +113089,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357818523'>python314Packages.aiosonic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077282'>python314Packages.aioswitcher.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115033,13 +113186,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077292'>python314Packages.altcha.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357818709'>python314Packages.altruistclient.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115054,13 +113200,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077293'>python314Packages.amaranth-boards.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077294'>python314Packages.amaranth-soc.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115068,24 +113207,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077287'>python314Packages.amaranth-soc.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077284'>python314Packages.amaranth.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077285'>python314Packages.amaranth.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -115103,56 +113228,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077297'>python314Packages.apswutils.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357818779'>python314Packages.aqualogic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065118'>python314Packages.argos-translate-files.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065128'>python314Packages.argostranslate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077300'>python314Packages.arviz-base.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077307'>python314Packages.arviz-plots.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077304'>python314Packages.arviz-stats.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077308'>python314Packages.arviz.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115264,20 +113340,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077311'>python314Packages.bambi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357819260'>python314Packages.bash-kernel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819385'>python314Packages.bleak-esphome.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115320,13 +113382,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077312'>python314Packages.boto3-stubs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819448'>python314Packages.bthome-ble.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115335,13 +113390,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357819470'>python314Packages.caido-sdk-client.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077316'>python314Packages.canvasapi.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115369,20 +113417,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358065405'>python314Packages.cltk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065428'>python314Packages.clu.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819641'>python314Packages.cometblue-lite.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115390,28 +113424,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077319'>python314Packages.compressed-tensors.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819662'>python314Packages.conduit-mpi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077320'>python314Packages.corner.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065441'>python314Packages.crewai.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115432,20 +113445,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077329'>python314Packages.cynthion.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077328'>python314Packages.daft.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819776'>python314Packages.dask-jobqueue.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115453,21 +113452,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077324'>python314Packages.databricks-sdk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819864'>python314Packages.deezer-python.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065504'>python314Packages.defeatbeta-api.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115488,21 +113473,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077345'>python314Packages.disposable-email-domains.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819955'>python314Packages.django-agnocomplete.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077341'>python314Packages.django-autoslug.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115537,20 +113508,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077344'>python314Packages.django-modeltranslation.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077343'>python314Packages.django-organizations.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357820421'>python314Packages.django-reversion.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115566,27 +113523,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357820429'>python314Packages.django-simple-history.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077342'>python314Packages.django-stubs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077348'>python314Packages.djangorestframework-stubs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065538'>python314Packages.dm-sonnet.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115618,13 +113554,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077352'>python314Packages.edalize.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -115691,76 +113620,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077354'>python314Packages.execnb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077378'>python314Packages.fastai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077358'>python314Packages.fastcore.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077377'>python314Packages.fastdownload.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077370'>python314Packages.fastgit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077374'>python314Packages.fastlite.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077376'>python314Packages.fastprogress.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077364'>python314Packages.fastspec.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077373'>python314Packages.fasttransform.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077368'>python314Packages.fasttransport.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357820980'>python314Packages.ffmpeg-normalize.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115775,27 +113634,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077389'>python314Packages.firedrake.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065657'>python314Packages.fireworks-ai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077382'>python314Packages.fla-core.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357763156'>python314Packages.flake8-import-order.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115804,13 +113642,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357821077'>python314Packages.flare-capa.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077386'>python314Packages.flash-linear-attention.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115852,13 +113683,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077392'>python314Packages.ghapi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357821287'>python314Packages.gidgethub.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115874,13 +113698,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357821288'>python314Packages.githubkit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077393'>python314Packages.gnucash.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -115943,13 +113760,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077399'>python314Packages.great-tables.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357821580'>python314Packages.greenplanet-energy-api.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115958,13 +113768,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357821597'>python314Packages.gtfs-station-stop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077397'>python314Packages.harlequin-snowflake.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116041,27 +113844,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077405'>python314Packages.jupysql-plugin.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077411'>python314Packages.jupysql.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065891'>python314Packages.k-diffusion.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357822159'>python314Packages.kbcstorage.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116076,244 +113858,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358065936'>python314Packages.kokoro.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077412'>python314Packages.kserve.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077409'>python314Packages.langchain-anthropic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077445'>python314Packages.langchain-aws.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077419'>python314Packages.langchain-azure-dynamic-sessions.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077420'>python314Packages.langchain-chroma.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077432'>python314Packages.langchain-classic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077433'>python314Packages.langchain-community.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077417'>python314Packages.langchain-core.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077421'>python314Packages.langchain-deepseek.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077422'>python314Packages.langchain-fireworks.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077425'>python314Packages.langchain-google-genai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077431'>python314Packages.langchain-groq.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077474'>python314Packages.langchain-huggingface.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077482'>python314Packages.langchain-mistralai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077496'>python314Packages.langchain-mongodb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077494'>python314Packages.langchain-ollama.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077443'>python314Packages.langchain-openai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077465'>python314Packages.langchain-perplexity.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077460'>python314Packages.langchain-sail.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077451'>python314Packages.langchain-tests.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077454'>python314Packages.langchain-text-splitters.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077480'>python314Packages.langchain-xai.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077408'>python314Packages.langchain.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077497'>python314Packages.langgraph-checkpoint-mongodb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077469'>python314Packages.langgraph-checkpoint-postgres.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077472'>python314Packages.langgraph-checkpoint-sqlite.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077466'>python314Packages.langgraph-checkpoint.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077481'>python314Packages.langgraph-prebuilt.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077478'>python314Packages.langgraph-sdk.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077499'>python314Packages.langgraph-store-mongodb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077461'>python314Packages.langgraph.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077484'>python314Packages.langsmith.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065979'>python314Packages.layoutparser.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357822347'>python314Packages.leaone-ble.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116322,13 +113866,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357822380'>python314Packages.librehardwaremonitor-api.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065998'>python314Packages.libretranslate.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116370,13 +113907,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/357872198'>python314Packages.llm-sandbox.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357822591'>python314Packages.llm-templates-fabric.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116385,13 +113915,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357822662'>python314Packages.llm-tools-sqlite.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077502'>python314Packages.loopy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116412,24 +113935,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077509'>python314Packages.luna-soc.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077505'>python314Packages.luna-usb.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077506'>python314Packages.luna-usb.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -116440,21 +113949,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077512'>python314Packages.mcap-ros2-support.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357822753'>python314Packages.meilisearch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066119'>python314Packages.meshtastic.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116469,55 +113964,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357822833'>python314Packages.mitsubishi-comfort.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077522'>python314Packages.mkdocs-drawio-exporter.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066150'>python314Packages.mlcroissant.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077515'>python314Packages.mlflow-skinny.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077517'>python314Packages.mlflow-tracing.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077521'>python314Packages.mlflow.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077534'>python314Packages.mmcv.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077528'>python314Packages.mmengine.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116741,13 +114187,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077535'>python314Packages.mypy-boto3-omics.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357823745'>python314Packages.mypy-boto3-ram.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116776,13 +114215,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077531'>python314Packages.mypy-boto3-route53resolver.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357823806'>python314Packages.mypy-boto3-sagemaker-metrics.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116805,13 +114237,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357823884'>python314Packages.mypy-boto3-sdb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077539'>python314Packages.mypy-boto3-securityhub.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116853,13 +114278,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077536'>python314Packages.mypy-boto3-workspaces.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357764112'>python314Packages.nanoeigenpy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116868,20 +114286,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357824012'>python314Packages.native-sparse-attention-pytorch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077546'>python314Packages.nbdev.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077544'>python314Packages.nemo-relay.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116909,27 +114313,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077556'>python314Packages.nix-kernel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077551'>python314Packages.nix-prefetch-github.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077553'>python314Packages.nixpkgs-updaters-library.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357824140'>python314Packages.noaa-coops.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116938,13 +114321,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357824161'>python314Packages.nocturne.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077561'>python314Packages.nutpie.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -116972,13 +114348,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077562'>python314Packages.onvif-parsers.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357824235'>python314Packages.onvif-zeep.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -116987,41 +114356,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357824354'>python314Packages.oralb-ble.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077563'>python314Packages.osxphotos.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066372'>python314Packages.pandantic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066369'>python314Packages.pandas-stubs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066387'>python314Packages.pandera.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066393'>python314Packages.pdfplumber.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117063,21 +114397,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077566'>python314Packages.ploomber-core.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357824589'>python314Packages.plover-combo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077568'>python314Packages.posthog.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117182,13 +114502,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077572'>python314Packages.pydriller.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357824936'>python314Packages.pydroid-ipcam.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117211,13 +114524,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357824974'>python314Packages.pyelectra.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077575'>python314Packages.pyemby.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117294,13 +114600,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077577'>python314Packages.pylacus.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357764564'>python314Packages.pylatex.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117316,27 +114615,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357825158'>python314Packages.pylint-django.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077581'>python314Packages.pymc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077587'>python314Packages.pyngo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077583'>python314Packages.pynmeagps.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117386,13 +114664,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357825427'>python314Packages.pyrympro.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066588'>python314Packages.pysbd.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117455,13 +114726,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077589'>python314Packages.pytest-resource-path.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357825626'>python314Packages.pytest-selenium.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117470,13 +114734,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357825670'>python314Packages.python-dropbox-api.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077593'>python314Packages.python-fasthtml.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117519,27 +114776,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357825804'>python314Packages.python-snoo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077595'>python314Packages.python3-gnutls.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077600'>python314Packages.python3-sipsimple.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077598'>python314Packages.python3-xcaplib.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117672,13 +114908,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077603'>python314Packages.rosbag-resurrector.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357826173'>python314Packages.roundtrip.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117687,13 +114916,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357826198'>python314Packages.ruuvitag-ble.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077607'>python314Packages.sagemaker-mlflow.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117749,13 +114971,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077608'>python314Packages.shiny.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357826365'>python314Packages.shopify-spy.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117770,21 +114985,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077614'>python314Packages.simplisafe-python.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357826437'>python314Packages.sismic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066828'>python314Packages.skrl.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -117833,48 +115034,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358066851'>python314Packages.spacy-curated-transformers.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066847'>python314Packages.spacy-loggers.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066849'>python314Packages.spacy-lookups-data.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066859'>python314Packages.spacy-transformers.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066850'>python314Packages.spacy.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077617'>python314Packages.sphinx-llm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357826676'>python314Packages.spmd-types.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -117917,105 +115076,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077630'>python314Packages.swh-auth.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077623'>python314Packages.swh-core.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077646'>python314Packages.swh-export.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077624'>python314Packages.swh-journal.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077622'>python314Packages.swh-model.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077640'>python314Packages.swh-objstorage.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077633'>python314Packages.swh-scanner.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077642'>python314Packages.swh-scheduler.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077641'>python314Packages.swh-storage.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077632'>python314Packages.swh-web-client.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357826824'>python314Packages.teltasync.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077647'>python314Packages.tencentcloud-sdk-python.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066974'>python314Packages.tensorflow-datasets.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066982'>python314Packages.textacy.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066980'>python314Packages.textnets.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118099,21 +115160,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077649'>python314Packages.torchrl.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357827083'>python314Packages.total-connect-client.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358067026'>python314Packages.translatehtml.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118128,27 +115175,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357827141'>python314Packages.tubeup.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077651'>python314Packages.types-pytz.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077654'>python314Packages.types-regex.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358067068'>python314Packages.unstructured.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118190,34 +115216,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077656'>python314Packages.vllm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077661'>python314Packages.volvocarsapi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077657'>python314Packages.vulners.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358067084'>python314Packages.wandb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357828500'>python314Packages.weatherflow4py.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -118226,13 +115224,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357828502'>python314Packages.webio-api.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077668'>python314Packages.whoisdomain.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118281,20 +115272,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077664'>python314Packages.yosys.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077665'>python314Packages.yosys.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357828621'>python314Packages.youtubeaio.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -118316,126 +115293,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077671'>python315Packages.aiopulse.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077678'>python315Packages.altcha.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077674'>python315Packages.amaranth-boards.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077685'>python315Packages.amaranth-boards.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077679'>python315Packages.amaranth-soc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077686'>python315Packages.amaranth-soc.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077673'>python315Packages.amaranth.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077682'>python315Packages.amaranth.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077683'>python315Packages.apswutils.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077690'>python315Packages.arviz-stats.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077691'>python315Packages.boto3-stubs.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357765500'>python315Packages.cypari.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077695'>python315Packages.disposable-email-domains.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077698'>python315Packages.edalize.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077699'>python315Packages.edalize.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077701'>python315Packages.fastcore.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077706'>python315Packages.fastgit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077704'>python315Packages.fastlite.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118463,49 +115321,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077710'>python315Packages.gnucash.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077713'>python315Packages.luna-soc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077715'>python315Packages.luna-soc.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077714'>python315Packages.luna-usb.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077712'>python315Packages.luna-usb.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357828839'>python315Packages.marantz-rs232.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077719'>python315Packages.mcap-ros2-support.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118785,13 +115601,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077721'>python315Packages.mypy-boto3-omics.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357829552'>python315Packages.mypy-boto3-pricing.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -118813,13 +115622,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077723'>python315Packages.mypy-boto3-route53resolver.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357829632'>python315Packages.mypy-boto3-rum.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -118835,13 +115637,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357829648'>python315Packages.mypy-boto3-sagemaker-runtime.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077724'>python315Packages.mypy-boto3-securityhub.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118897,28 +115692,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077728'>python315Packages.mypy-boto3-workspaces.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077732'>python315Packages.nix-prefetch-github.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357829814'>python315Packages.playwright-stealth.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077735'>python315Packages.pydriller.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118932,21 +115706,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077738'>python315Packages.pylacus.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357765642'>python315Packages.pylatex.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077741'>python315Packages.pynmeagps.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -118961,13 +115721,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357829911'>python315Packages.pytest-playwright.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077745'>python315Packages.pytest-resource-path.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119016,20 +115769,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077747'>python315Packages.types-pytz.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077750'>python315Packages.types-regex.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830018'>python315Packages.validate-pyproject.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119041,20 +115780,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077754'>python315Packages.yosys.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077755'>python315Packages.yosys.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119073,13 +115798,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357830069'>qctools.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358022118'>qemu_full.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119135,42 +115853,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077757'>quarkus.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077763'>qui.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077759'>quick-webapps.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077761'>quick-webapps.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830234'>quickwit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077764'>quint.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119195,34 +115878,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077768'>r2modman.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077773'>radarr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077769'>ragenix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077775'>raindrop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119251,13 +115906,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077777'>recordly.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119324,13 +115972,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077786'>repath-studio.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830436'>rescript-language-server.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119359,13 +116000,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077783'>retroarch-free.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830476'>retrofe.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119380,13 +116014,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077789'>revolt-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830514'>rich-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119398,13 +116025,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077788'>ride.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119436,35 +116056,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077791'>rocketchat-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077793'>rofi-games.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077800'>rosbag-resurrector.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830600'>rotate-backups.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077798'>routedns.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119485,13 +116077,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077802'>rsop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830623'>rss-bridge-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119506,28 +116091,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077804'>rstudio.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077812'>rstudioWrapper.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077807'>rstudioWrapper.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077806'>rtl.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119548,34 +116112,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077820'>runiq.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077824'>runs-on-cli.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077814'>rust-analyzer-unwrapped.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077818'>rust-analyzer.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830763'>rustdesk-flutter.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119583,24 +116119,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077826'>rustfs.aarch64-darwin</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-darwin</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077823'>rustfs.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077827'>rustfs.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119632,13 +116154,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077829'>safeeyes.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830791'>sapling.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119654,13 +116169,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357830797'>satisfactorymodmanager.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077830'>satochip-utils.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119688,24 +116196,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077833'>sbomnix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077837'>sby.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077836'>sby.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119724,13 +116218,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357830837'>scenebuilder.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077840'>scooter.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -119765,13 +116252,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077845'>session-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357830959'>sfinx.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119786,20 +116266,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077844'>shairport-sync-airplay2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077843'>shairport-sync.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077846'>sharedown.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119807,31 +116273,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077852'>sharedown.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077854'>shiru.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077849'>shogihome.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077848'>shogihome.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119856,13 +116301,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077865'>sieve-editor-gui.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077873'>signal-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119870,24 +116308,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077856'>signal-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077860'>silice.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077859'>silice.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -119933,20 +116357,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077867'>siyuan.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077892'>sketchybar-app-font.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831122'>skills.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119975,13 +116385,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077869'>slacky.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831136'>slade.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -119989,38 +116392,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077870'>slang-format.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077874'>slang-server.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077868'>slang-server.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077877'>slimevr.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077876'>slimevr.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120039,13 +116414,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357831193'>smb3-foundry.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358067525'>smbcrawler.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -120080,13 +116448,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077886'>snowflake-cli.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831232'>soi.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120115,21 +116476,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077883'>solidtime-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831266'>soltys.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077882'>sonarr.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -120154,13 +116501,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077890'>sparkle.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120206,13 +116546,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077894'>splayer-next.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831346'>sportstracker.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120231,20 +116564,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077896'>sqlpage.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077897'>sqlpage.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120269,20 +116588,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077899'>stalwart-migrate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077898'>stalwart-migrate.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831429'>stalwart-vandelay.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120304,13 +116609,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077901'>standardnotes.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831455'>statping-ng.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120325,31 +116623,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077908'>stencila.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077904'>stencila.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358077905'>stoat-desktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077907'>stoat-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120371,13 +116648,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077909'>stretchly.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120409,13 +116679,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077911'>super-productivity.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831589'>supermodel.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120444,20 +116707,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077919'>surfpool.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077917'>surfpool.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831596'>surge-cli.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120466,13 +116715,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357831615'>sushi.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077915'>sv-lang.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -120500,42 +116742,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077923'>swh.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077921'>swiftPackages.prefetch-swiftpm-deps.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077931'>swiftPackages.swiftpm2nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077932'>swiftpm2nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831665'>switcheroo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077938'>sylkserver.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -120556,13 +116763,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077933'>system-manager.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831723'>t-rec.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120574,13 +116774,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077939'>t3code.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120605,27 +116798,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077943'>taradino.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077944'>tasks.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077942'>tasks.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831785'>taterclient-ddnet.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120637,13 +116809,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077946'>teams-for-linux.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -120696,70 +116861,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077948'>terra-station.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077960'>terraform-providers.dopplerhq_doppler.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077951'>terraform-providers.goharbor_harbor.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077957'>terraform-providers.newrelic_newrelic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077954'>terraform-providers.opentelekomcloud_opentelekomcloud.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077961'>terraform-providers.turbot_turbot.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077962'>terranix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357831874'>tesla_auth.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078208'>tested</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077969'>tests.dhall.generateDhallDirectoryPackage.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -120787,104 +116889,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358077973'>tests.fetchgit.cached-prefetch-avoids-fetch.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077976'>tests.fetchgit.prefetch-git-no-add-path.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077979'>tests.haskell.cabalSdist.hercules-ci-cnix-store.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077980'>tests.home-assistant-components.acmeda.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077982'>tests.home-assistant-components.airq.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077984'>tests.home-assistant-components.emby.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077986'>tests.home-assistant-components.onvif.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077990'>tests.home-assistant-components.ridwell.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077989'>tests.home-assistant-components.simplisafe.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077992'>tests.home-assistant-components.switcher_kis.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077993'>tests.home-assistant-components.volvo.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358077997'>tests.home-assistant-components.whois.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078005'>tests.lib-tests.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078022'>tests.nixos-functions.nixos-test.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834486'>tests.php.overrideAttrs-preserves-enabled-extensions.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -120899,84 +116903,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078016'>tests.pkg-config.defaultPkgConfigPackages.nix-cmd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078011'>tests.pkg-config.defaultPkgConfigPackages.nix-expr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078018'>tests.pkg-config.defaultPkgConfigPackages.nix-main.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078017'>tests.pkg-config.defaultPkgConfigPackages.nix-store.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078020'>tests.pkg-config.defaultPkgConfigPackages.tests-combined.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078003'>tests.pkgs-lib.formats-tests.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078002'>tests.pkgs-lib.formats.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834503'>tests.pnpm.pnpm-empty-lockfile.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078026'>tests.testers.lycheeLinkCheck.network.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078031'>tests.testers.nixosTest-example.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078029'>tests.testers.runNixOSTest-example.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078030'>tests.testers.runNixOSTest-extendNixOS.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121005,13 +116932,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357767151'>tests.texlive.texdoc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078032'>tests.trivial-builders.references.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121095,13 +117015,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078035'>tftui.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834710'>thelounge.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121113,20 +117026,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078039'>thorium-reader.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078040'>threema-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121207,13 +117106,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078045'>tika.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834774'>tilix.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121256,35 +117148,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078053'>tlaps.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078046'>tlsx.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834835'>tochd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358067766'>tocpdf.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078051'>tomlplusplus.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121333,13 +117197,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078055'>trilium-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357834962'>triton.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121354,21 +117211,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358067802'>tts.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835022'>turborepo-remote-cache.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078056'>turnon.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121403,13 +117246,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078061'>twinejs.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835071'>typography.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121424,45 +117260,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078069'>uiua-unstable.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078064'>uiua-unstable.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078065'>uiua.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078063'>uiua.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078068'>uivonim.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078070'>uivonim.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121477,20 +117278,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078072'>umbriel.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078071'>umbriel.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121515,28 +117302,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078073'>unofficial-homestuck-collection.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835161'>unscii.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078079'>update-nix-fetchgit.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078075'>update-python-libraries.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121592,20 +117358,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078084'>v2rayn.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078082'>vacask.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835250'>vacuum-go.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121617,13 +117369,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078081'>vacuum-tube.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121676,35 +117421,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078087'>versatiles.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078095'>versatiles.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078093'>vesktop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078090'>vesktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078091'>victoriametrics.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -121715,27 +117432,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078097'>vidmerger.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078100'>vikunja-desktop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078102'>vikunja-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121872,20 +117568,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078108'>vimPlugins.rustaceanvim.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078105'>vimPluginsUpdater.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357750375'>vis.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -121914,31 +117596,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078113'>vllm.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078112'>vmagent.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835560'>vnote.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078114'>vrcx.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -121964,20 +117625,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357835636'>vscode-extensions.ocamlpro.superbol.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078116'>vscode-extensions.oxc.oxc-vscode.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078121'>vscode-extensions.rust-lang.rust-analyzer.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -122019,21 +117666,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358068153'>vtk_9_6.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835736'>vtsls.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078125'>vulnix.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -122124,13 +117757,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078139'>waypaper-engine.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835789'>wayvnc.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -122173,24 +117799,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078127'>webcord-vencord.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078132'>webcord.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078136'>webcord.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122201,35 +117813,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078134'>webeep-sync.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078141'>weblate.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078135'>webtorrent_desktop.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078155'>webtorrent_desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078137'>werf-bin.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -122264,13 +117848,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078146'>whatsapp-electron.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357835856'>whatsie.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -122279,27 +117856,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357835867'>wheelwizard.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078150'>whisparr.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078149'>whisparr_2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078144'>whisparr_3.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -122317,13 +117873,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078154'>winboat.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122352,13 +117901,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078158'>wire-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122453,13 +117995,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078160'>wp4nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357836045'>wsrepl.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -122488,42 +118023,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078163'>xcpc.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078172'>xdg-desktop-portal-cosmic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078166'>xdg-desktop-portal-cosmic.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078165'>xdg-desktop-portal-generic.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357836114'>xdg-desktop-portal-termfilechooser.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078170'>xdg-desktop-portal-umbriel.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -122541,20 +118041,6 @@ Built for evals:
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078171'>xemu.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078168'>xemu.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122600,13 +118086,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078175'>ycmd.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078206'>yosys-bluespec.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -122614,38 +118093,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078204'>yosys-bluespec.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078181'>yosys-ghdl.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078179'>yosys-ghdl.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078177'>yosys.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078178'>yosys.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122677,24 +118128,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078187'>ytdownloader.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078183'>ytmdesktop.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078184'>ytmdesktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 <tr>
 <td>
@@ -122747,13 +118184,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078189'>zennotes-desktop.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357836405'>zincsearch.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -122775,45 +118205,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358078191'>zon2nix.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078202'>zsh-vi-mode.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078201'>zsnes2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078195'>zsync2.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358078203'>zulip.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358078200'>zulip.x86_64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>x86_64-linux</th>
 </tr>
 </table>
 </details>
@@ -123641,6 +119036,185 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358066851'>aarch64-linux python3.14-moviepy-2.2.1</a></tt></summary>
+<ul>
+<li>alpaca.aarch64-linux</li>
+<li>alpaca.x86_64-linux</li>
+<li>backgroundremover.aarch64-darwin</li>
+<li>backgroundremover.aarch64-linux</li>
+<li>backgroundremover.x86_64-linux</li>
+<li>libretranslate.aarch64-linux</li>
+<li>libretranslate.x86_64-linux</li>
+<li>minari.aarch64-linux</li>
+<li>minari.x86_64-linux</li>
+<li>owocr.aarch64-linux</li>
+<li>owocr.x86_64-linux</li>
+<li>pkgsRocm.alpaca.x86_64-linux</li>
+<li>pkgsRocm.backgroundremover.x86_64-linux</li>
+<li>pkgsRocm.minari.x86_64-linux</li>
+<li>pkgsRocm.owocr.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.ale-py.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.argos-translate-files.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.argostranslate.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.baselines.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.brax.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.cltk.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.defeatbeta-api.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.evosax.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.fireworks-ai.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.gymnasium.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.k-diffusion.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.kokoro.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.langchain-fireworks.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.lerobot.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.minari.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.multiscale-spatial-image.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pettingzoo.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pysbd.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.shimmy.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.skrl.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.spacy-curated-transformers.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.spacy-loggers.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.spacy-lookups-data.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.spacy-transformers.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.spacy.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.stable-baselines3.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.stytra.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.textacy.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.textnets.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.tianshou.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.translatehtml.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.vmas.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.wandb.x86_64-linux</li>
+<li>pkgsRocm.unstructured-api.x86_64-linux</li>
+<li>python314Packages.ale-py.aarch64-linux</li>
+<li>python314Packages.ale-py.x86_64-linux</li>
+<li>python314Packages.aplpy.aarch64-linux</li>
+<li>python314Packages.aplpy.x86_64-linux</li>
+<li>python314Packages.argos-translate-files.aarch64-darwin</li>
+<li>python314Packages.argos-translate-files.aarch64-linux</li>
+<li>python314Packages.argos-translate-files.x86_64-linux</li>
+<li>python314Packages.argostranslate.aarch64-linux</li>
+<li>python314Packages.argostranslate.x86_64-linux</li>
+<li>python314Packages.baselines.aarch64-darwin</li>
+<li>python314Packages.baselines.aarch64-linux</li>
+<li>python314Packages.baselines.x86_64-linux</li>
+<li>python314Packages.brax.aarch64-linux</li>
+<li>python314Packages.brax.x86_64-linux</li>
+<li>python314Packages.bsuite.aarch64-darwin</li>
+<li>python314Packages.bsuite.aarch64-linux</li>
+<li>python314Packages.bsuite.x86_64-linux</li>
+<li>python314Packages.cltk.aarch64-darwin</li>
+<li>python314Packages.cltk.aarch64-linux</li>
+<li>python314Packages.cltk.x86_64-linux</li>
+<li>python314Packages.dask-image.aarch64-darwin</li>
+<li>python314Packages.dask-image.aarch64-linux</li>
+<li>python314Packages.dask-image.x86_64-linux</li>
+<li>python314Packages.defeatbeta-api.aarch64-darwin</li>
+<li>python314Packages.defeatbeta-api.aarch64-linux</li>
+<li>python314Packages.defeatbeta-api.x86_64-linux</li>
+<li>python314Packages.evosax.aarch64-linux</li>
+<li>python314Packages.evosax.x86_64-linux</li>
+<li>python314Packages.fastai.aarch64-linux</li>
+<li>python314Packages.fireworks-ai.aarch64-darwin</li>
+<li>python314Packages.fireworks-ai.aarch64-linux</li>
+<li>python314Packages.fireworks-ai.x86_64-linux</li>
+<li>python314Packages.gym.aarch64-darwin</li>
+<li>python314Packages.gym.aarch64-linux</li>
+<li>python314Packages.gym.x86_64-linux</li>
+<li>python314Packages.gymnasium.aarch64-linux</li>
+<li>python314Packages.gymnasium.x86_64-linux</li>
+<li>python314Packages.k-diffusion.aarch64-darwin</li>
+<li>python314Packages.k-diffusion.aarch64-linux</li>
+<li>python314Packages.k-diffusion.x86_64-linux</li>
+<li>python314Packages.kokoro.aarch64-darwin</li>
+<li>python314Packages.kokoro.aarch64-linux</li>
+<li>python314Packages.kokoro.x86_64-linux</li>
+<li>python314Packages.langchain-fireworks.aarch64-darwin</li>
+<li>python314Packages.langchain-fireworks.aarch64-linux</li>
+<li>python314Packages.langchain-fireworks.x86_64-linux</li>
+<li>python314Packages.lerobot.aarch64-linux</li>
+<li>python314Packages.lerobot.x86_64-linux</li>
+<li>python314Packages.libretranslate.aarch64-darwin</li>
+<li>python314Packages.libretranslate.aarch64-linux</li>
+<li>python314Packages.minari.aarch64-linux</li>
+<li>python314Packages.minari.x86_64-linux</li>
+<li>python314Packages.pettingzoo.aarch64-darwin</li>
+<li>python314Packages.pettingzoo.aarch64-linux</li>
+<li>python314Packages.pettingzoo.x86_64-linux</li>
+<li>python314Packages.pims.aarch64-darwin</li>
+<li>python314Packages.pims.aarch64-linux</li>
+<li>python314Packages.pims.x86_64-linux</li>
+<li>python314Packages.pvextractor.aarch64-linux</li>
+<li>python314Packages.pvextractor.x86_64-linux</li>
+<li>python314Packages.pysbd.aarch64-darwin</li>
+<li>python314Packages.pysbd.aarch64-linux</li>
+<li>python314Packages.pysbd.x86_64-linux</li>
+<li>python314Packages.reproject.aarch64-linux</li>
+<li>python314Packages.reproject.x86_64-linux</li>
+<li>python314Packages.shimmy.aarch64-linux</li>
+<li>python314Packages.shimmy.x86_64-linux</li>
+<li>python314Packages.skrl.aarch64-linux</li>
+<li>python314Packages.skrl.x86_64-linux</li>
+<li>python314Packages.spacy-curated-transformers.aarch64-darwin</li>
+<li>python314Packages.spacy-curated-transformers.aarch64-linux</li>
+<li>python314Packages.spacy-curated-transformers.x86_64-linux</li>
+<li>python314Packages.spacy-loggers.aarch64-darwin</li>
+<li>python314Packages.spacy-loggers.aarch64-linux</li>
+<li>python314Packages.spacy-loggers.x86_64-linux</li>
+<li>python314Packages.spacy-lookups-data.aarch64-darwin</li>
+<li>python314Packages.spacy-lookups-data.aarch64-linux</li>
+<li>python314Packages.spacy-lookups-data.x86_64-linux</li>
+<li>python314Packages.spacy-transformers.aarch64-darwin</li>
+<li>python314Packages.spacy-transformers.aarch64-linux</li>
+<li>python314Packages.spacy-transformers.x86_64-linux</li>
+<li>python314Packages.spacy.aarch64-darwin</li>
+<li>python314Packages.spacy.aarch64-linux</li>
+<li>python314Packages.spacy.x86_64-linux</li>
+<li>python314Packages.spectral-cube.aarch64-darwin</li>
+<li>python314Packages.spectral-cube.aarch64-linux</li>
+<li>python314Packages.spectral-cube.x86_64-linux</li>
+<li>python314Packages.stable-baselines3.aarch64-linux</li>
+<li>python314Packages.stable-baselines3.x86_64-linux</li>
+<li>python314Packages.stytra.aarch64-darwin</li>
+<li>python314Packages.stytra.aarch64-linux</li>
+<li>python314Packages.stytra.x86_64-linux</li>
+<li>python314Packages.sunpy.aarch64-linux</li>
+<li>python314Packages.sunpy.x86_64-linux</li>
+<li>python314Packages.textacy.aarch64-darwin</li>
+<li>python314Packages.textacy.aarch64-linux</li>
+<li>python314Packages.textacy.x86_64-linux</li>
+<li>python314Packages.textnets.aarch64-darwin</li>
+<li>python314Packages.textnets.aarch64-linux</li>
+<li>python314Packages.textnets.x86_64-linux</li>
+<li>python314Packages.tianshou.aarch64-darwin</li>
+<li>python314Packages.tianshou.aarch64-linux</li>
+<li>python314Packages.tianshou.x86_64-linux</li>
+<li>python314Packages.torchrl.aarch64-linux</li>
+<li>python314Packages.torchrl.x86_64-linux</li>
+<li>python314Packages.translatehtml.aarch64-linux</li>
+<li>python314Packages.translatehtml.x86_64-linux</li>
+<li>python314Packages.unstructured.aarch64-darwin</li>
+<li>python314Packages.unstructured.aarch64-linux</li>
+<li>python314Packages.unstructured.x86_64-linux</li>
+<li>python314Packages.vmas.aarch64-linux</li>
+<li>python314Packages.vmas.x86_64-linux</li>
+<li>python314Packages.wandb.aarch64-darwin</li>
+<li>python314Packages.wandb.aarch64-linux</li>
+<li>python314Packages.wandb.x86_64-linux</li>
+<li>tartube.aarch64-linux</li>
+<li>tartube.x86_64-linux</li>
+<li>tts.aarch64-darwin</li>
+<li>tts.aarch64-linux</li>
+<li>unstructured-api.aarch64-darwin</li>
+<li>unstructured-api.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>266</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/358067006'>aarch64-darwin geos-3.14.1</a></tt></summary>
 <ul>
 <li>apkleaks.aarch64-darwin</li>
@@ -123823,161 +119397,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358066989'>x86_64-linux python3.14-moviepy-2.2.1</a></tt></summary>
-<ul>
-<li>alpaca.x86_64-linux</li>
-<li>backgroundremover.aarch64-darwin</li>
-<li>backgroundremover.aarch64-linux</li>
-<li>backgroundremover.x86_64-linux</li>
-<li>libretranslate.x86_64-linux</li>
-<li>minari.aarch64-linux</li>
-<li>minari.x86_64-linux</li>
-<li>owocr.x86_64-linux</li>
-<li>pkgsRocm.alpaca.x86_64-linux</li>
-<li>pkgsRocm.backgroundremover.x86_64-linux</li>
-<li>pkgsRocm.minari.x86_64-linux</li>
-<li>pkgsRocm.owocr.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.ale-py.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.argos-translate-files.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.argostranslate.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.baselines.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.brax.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.cltk.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.defeatbeta-api.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.evosax.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.fireworks-ai.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.gymnasium.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.k-diffusion.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.kokoro.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.langchain-fireworks.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.lerobot.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.minari.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.multiscale-spatial-image.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pettingzoo.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pysbd.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.shimmy.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.skrl.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.spacy-curated-transformers.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.spacy-loggers.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.spacy-lookups-data.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.spacy-transformers.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.spacy.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.stable-baselines3.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.stytra.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.textacy.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.textnets.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.tianshou.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.translatehtml.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.vmas.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.wandb.x86_64-linux</li>
-<li>pkgsRocm.unstructured-api.x86_64-linux</li>
-<li>python314Packages.ale-py.aarch64-linux</li>
-<li>python314Packages.ale-py.x86_64-linux</li>
-<li>python314Packages.aplpy.aarch64-linux</li>
-<li>python314Packages.aplpy.x86_64-linux</li>
-<li>python314Packages.argos-translate-files.aarch64-darwin</li>
-<li>python314Packages.argos-translate-files.x86_64-linux</li>
-<li>python314Packages.argostranslate.x86_64-linux</li>
-<li>python314Packages.baselines.aarch64-darwin</li>
-<li>python314Packages.baselines.aarch64-linux</li>
-<li>python314Packages.baselines.x86_64-linux</li>
-<li>python314Packages.brax.aarch64-linux</li>
-<li>python314Packages.brax.x86_64-linux</li>
-<li>python314Packages.bsuite.aarch64-darwin</li>
-<li>python314Packages.bsuite.aarch64-linux</li>
-<li>python314Packages.bsuite.x86_64-linux</li>
-<li>python314Packages.cltk.aarch64-darwin</li>
-<li>python314Packages.cltk.x86_64-linux</li>
-<li>python314Packages.dask-image.aarch64-darwin</li>
-<li>python314Packages.dask-image.aarch64-linux</li>
-<li>python314Packages.dask-image.x86_64-linux</li>
-<li>python314Packages.defeatbeta-api.aarch64-darwin</li>
-<li>python314Packages.defeatbeta-api.x86_64-linux</li>
-<li>python314Packages.evosax.aarch64-linux</li>
-<li>python314Packages.evosax.x86_64-linux</li>
-<li>python314Packages.fireworks-ai.aarch64-darwin</li>
-<li>python314Packages.fireworks-ai.x86_64-linux</li>
-<li>python314Packages.gym.aarch64-darwin</li>
-<li>python314Packages.gym.aarch64-linux</li>
-<li>python314Packages.gym.x86_64-linux</li>
-<li>python314Packages.gymnasium.aarch64-linux</li>
-<li>python314Packages.gymnasium.x86_64-linux</li>
-<li>python314Packages.k-diffusion.aarch64-darwin</li>
-<li>python314Packages.k-diffusion.x86_64-linux</li>
-<li>python314Packages.kokoro.aarch64-darwin</li>
-<li>python314Packages.kokoro.x86_64-linux</li>
-<li>python314Packages.langchain-fireworks.aarch64-darwin</li>
-<li>python314Packages.langchain-fireworks.x86_64-linux</li>
-<li>python314Packages.lerobot.aarch64-linux</li>
-<li>python314Packages.lerobot.x86_64-linux</li>
-<li>python314Packages.libretranslate.aarch64-darwin</li>
-<li>python314Packages.minari.aarch64-linux</li>
-<li>python314Packages.minari.x86_64-linux</li>
-<li>python314Packages.pettingzoo.aarch64-darwin</li>
-<li>python314Packages.pettingzoo.aarch64-linux</li>
-<li>python314Packages.pettingzoo.x86_64-linux</li>
-<li>python314Packages.pims.aarch64-darwin</li>
-<li>python314Packages.pims.aarch64-linux</li>
-<li>python314Packages.pims.x86_64-linux</li>
-<li>python314Packages.pvextractor.aarch64-linux</li>
-<li>python314Packages.pvextractor.x86_64-linux</li>
-<li>python314Packages.pysbd.aarch64-darwin</li>
-<li>python314Packages.pysbd.x86_64-linux</li>
-<li>python314Packages.reproject.aarch64-linux</li>
-<li>python314Packages.reproject.x86_64-linux</li>
-<li>python314Packages.shimmy.aarch64-linux</li>
-<li>python314Packages.shimmy.x86_64-linux</li>
-<li>python314Packages.skrl.x86_64-linux</li>
-<li>python314Packages.spacy-curated-transformers.aarch64-darwin</li>
-<li>python314Packages.spacy-curated-transformers.x86_64-linux</li>
-<li>python314Packages.spacy-loggers.aarch64-darwin</li>
-<li>python314Packages.spacy-loggers.x86_64-linux</li>
-<li>python314Packages.spacy-lookups-data.aarch64-darwin</li>
-<li>python314Packages.spacy-lookups-data.x86_64-linux</li>
-<li>python314Packages.spacy-transformers.aarch64-darwin</li>
-<li>python314Packages.spacy-transformers.x86_64-linux</li>
-<li>python314Packages.spacy.aarch64-darwin</li>
-<li>python314Packages.spacy.x86_64-linux</li>
-<li>python314Packages.spectral-cube.aarch64-darwin</li>
-<li>python314Packages.spectral-cube.aarch64-linux</li>
-<li>python314Packages.spectral-cube.x86_64-linux</li>
-<li>python314Packages.stable-baselines3.aarch64-linux</li>
-<li>python314Packages.stable-baselines3.x86_64-linux</li>
-<li>python314Packages.stytra.aarch64-darwin</li>
-<li>python314Packages.stytra.aarch64-linux</li>
-<li>python314Packages.stytra.x86_64-linux</li>
-<li>python314Packages.sunpy.aarch64-linux</li>
-<li>python314Packages.sunpy.x86_64-linux</li>
-<li>python314Packages.textacy.aarch64-darwin</li>
-<li>python314Packages.textacy.x86_64-linux</li>
-<li>python314Packages.textnets.aarch64-darwin</li>
-<li>python314Packages.textnets.x86_64-linux</li>
-<li>python314Packages.tianshou.aarch64-darwin</li>
-<li>python314Packages.tianshou.aarch64-linux</li>
-<li>python314Packages.tianshou.x86_64-linux</li>
-<li>python314Packages.torchrl.x86_64-linux</li>
-<li>python314Packages.translatehtml.x86_64-linux</li>
-<li>python314Packages.unstructured.aarch64-darwin</li>
-<li>python314Packages.unstructured.x86_64-linux</li>
-<li>python314Packages.vmas.aarch64-linux</li>
-<li>python314Packages.vmas.x86_64-linux</li>
-<li>python314Packages.wandb.aarch64-darwin</li>
-<li>python314Packages.wandb.x86_64-linux</li>
-<li>tartube.aarch64-linux</li>
-<li>tartube.x86_64-linux</li>
-<li>tts.aarch64-darwin</li>
-<li>unstructured-api.aarch64-darwin</li>
-<li>unstructured-api.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>216</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/358065125'>aarch64-darwin mupdf-1.28.5</a></tt></summary>
 <ul>
 <li>browsr.aarch64-darwin</li>
+<li>browsr.aarch64-linux</li>
 <li>browsr.x86_64-linux</li>
 <li>cardimpose.aarch64-darwin</li>
 <li>cardimpose.aarch64-linux</li>
@@ -123987,6 +119410,7 @@ Built for evals:
 <li>censor.x86_64-linux</li>
 <li>kcc.aarch64-linux</li>
 <li>kcc.x86_64-linux</li>
+<li>libretranslate.aarch64-linux</li>
 <li>libretranslate.x86_64-linux</li>
 <li>librum.aarch64-darwin</li>
 <li>librum.aarch64-linux</li>
@@ -124059,7 +119483,121 @@ Built for evals:
 </ul>
 </details>
 </td>
-<td>201</td>
+<td>205</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358066393'>aarch64-linux python3.14-tables-3.11.1</a></tt></summary>
+<ul>
+<li>aclpubcheck.aarch64-linux</li>
+<li>aclpubcheck.x86_64-linux</li>
+<li>alpaca.aarch64-linux</li>
+<li>cgt-calc.aarch64-darwin</li>
+<li>cgt-calc.aarch64-linux</li>
+<li>cgt-calc.x86_64-linux</li>
+<li>contact.aarch64-linux</li>
+<li>contact.x86_64-linux</li>
+<li>convertx.aarch64-linux</li>
+<li>convertx.x86_64-linux</li>
+<li>crewai.aarch64-linux</li>
+<li>hindsight-api-slim.aarch64-darwin</li>
+<li>kirocrew.aarch64-darwin</li>
+<li>kirocrew.aarch64-linux</li>
+<li>kirocrew.x86_64-linux</li>
+<li>markitdown-mcp.aarch64-linux</li>
+<li>markitdown-mcp.x86_64-linux</li>
+<li>markitdown.x86_64-linux</li>
+<li>meshtastic.aarch64-linux</li>
+<li>meshtastic.x86_64-linux</li>
+<li>pandera.aarch64-darwin</li>
+<li>pandera.aarch64-linux</li>
+<li>pandera.x86_64-linux</li>
+<li>pkgsRocm.aclpubcheck.x86_64-linux</li>
+<li>pkgsRocm.alpaca.x86_64-linux</li>
+<li>pkgsRocm.cgt-calc.x86_64-linux</li>
+<li>pkgsRocm.contact.x86_64-linux</li>
+<li>pkgsRocm.convertx.x86_64-linux</li>
+<li>pkgsRocm.hindsight-api-slim.x86_64-linux</li>
+<li>pkgsRocm.markitdown-mcp.x86_64-linux</li>
+<li>pkgsRocm.markitdown.x86_64-linux</li>
+<li>pkgsRocm.meshtastic.x86_64-linux</li>
+<li>pkgsRocm.pandera.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.apptools.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.crewai.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.deepdish.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.envisage.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.flammkuchen.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.h5io.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.layoutparser.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.markitdown.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mayavi.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mdtraj.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.meshtastic.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mlcroissant.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mne.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pandantic.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pandas-stubs.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pandera.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pdfplumber.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.pyseries.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.unstructured-inference.x86_64-linux</li>
+<li>pkgsRocm.tocpdf.x86_64-linux</li>
+<li>python314Packages.apptools.aarch64-darwin</li>
+<li>python314Packages.apptools.aarch64-linux</li>
+<li>python314Packages.apptools.x86_64-linux</li>
+<li>python314Packages.crewai.aarch64-linux</li>
+<li>python314Packages.deepdish.aarch64-darwin</li>
+<li>python314Packages.deepdish.aarch64-linux</li>
+<li>python314Packages.deepdish.x86_64-linux</li>
+<li>python314Packages.dm-sonnet.x86_64-linux</li>
+<li>python314Packages.envisage.aarch64-darwin</li>
+<li>python314Packages.envisage.aarch64-linux</li>
+<li>python314Packages.envisage.x86_64-linux</li>
+<li>python314Packages.flammkuchen.aarch64-darwin</li>
+<li>python314Packages.flammkuchen.aarch64-linux</li>
+<li>python314Packages.flammkuchen.x86_64-linux</li>
+<li>python314Packages.h5io.aarch64-darwin</li>
+<li>python314Packages.h5io.aarch64-linux</li>
+<li>python314Packages.h5io.x86_64-linux</li>
+<li>python314Packages.layoutparser.aarch64-darwin</li>
+<li>python314Packages.layoutparser.aarch64-linux</li>
+<li>python314Packages.layoutparser.x86_64-linux</li>
+<li>python314Packages.markitdown.x86_64-linux</li>
+<li>python314Packages.mayavi.aarch64-linux</li>
+<li>python314Packages.mayavi.x86_64-linux</li>
+<li>python314Packages.mdtraj.aarch64-darwin</li>
+<li>python314Packages.mdtraj.aarch64-linux</li>
+<li>python314Packages.mdtraj.x86_64-linux</li>
+<li>python314Packages.meshtastic.aarch64-linux</li>
+<li>python314Packages.meshtastic.x86_64-linux</li>
+<li>python314Packages.mlcroissant.aarch64-linux</li>
+<li>python314Packages.mne.aarch64-darwin</li>
+<li>python314Packages.mne.aarch64-linux</li>
+<li>python314Packages.mne.x86_64-linux</li>
+<li>python314Packages.pandantic.aarch64-darwin</li>
+<li>python314Packages.pandantic.aarch64-linux</li>
+<li>python314Packages.pandantic.x86_64-linux</li>
+<li>python314Packages.pandas-stubs.aarch64-linux</li>
+<li>python314Packages.pandas-stubs.x86_64-linux</li>
+<li>python314Packages.pandera.aarch64-linux</li>
+<li>python314Packages.pandera.x86_64-linux</li>
+<li>python314Packages.pdfplumber.aarch64-linux</li>
+<li>python314Packages.pdfplumber.x86_64-linux</li>
+<li>python314Packages.pyseries.aarch64-linux</li>
+<li>python314Packages.pyseries.x86_64-linux</li>
+<li>python314Packages.stytra.aarch64-darwin</li>
+<li>python314Packages.unstructured-inference.x86_64-linux</li>
+<li>smbcrawler.aarch64-darwin</li>
+<li>smbcrawler.aarch64-linux</li>
+<li>smbcrawler.x86_64-linux</li>
+<li>tocpdf.aarch64-linux</li>
+<li>tocpdf.x86_64-linux</li>
+<li>unstructured-api.aarch64-darwin</li>
+</ul>
+</details>
+</td>
+<td>190</td>
 </tr>
 <tr>
 <td>
@@ -124156,100 +119694,6 @@ Built for evals:
 </details>
 </td>
 <td>163</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358066105'>x86_64-linux python3.14-tables-3.11.1</a></tt></summary>
-<ul>
-<li>aclpubcheck.x86_64-linux</li>
-<li>cgt-calc.aarch64-darwin</li>
-<li>cgt-calc.x86_64-linux</li>
-<li>contact.x86_64-linux</li>
-<li>convertx.x86_64-linux</li>
-<li>hindsight-api-slim.aarch64-darwin</li>
-<li>kirocrew.aarch64-darwin</li>
-<li>kirocrew.x86_64-linux</li>
-<li>markitdown-mcp.x86_64-linux</li>
-<li>markitdown.x86_64-linux</li>
-<li>meshtastic.x86_64-linux</li>
-<li>pandera.aarch64-darwin</li>
-<li>pandera.x86_64-linux</li>
-<li>pkgsRocm.aclpubcheck.x86_64-linux</li>
-<li>pkgsRocm.alpaca.x86_64-linux</li>
-<li>pkgsRocm.cgt-calc.x86_64-linux</li>
-<li>pkgsRocm.contact.x86_64-linux</li>
-<li>pkgsRocm.convertx.x86_64-linux</li>
-<li>pkgsRocm.hindsight-api-slim.x86_64-linux</li>
-<li>pkgsRocm.markitdown-mcp.x86_64-linux</li>
-<li>pkgsRocm.markitdown.x86_64-linux</li>
-<li>pkgsRocm.meshtastic.x86_64-linux</li>
-<li>pkgsRocm.pandera.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.apptools.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.crewai.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.deepdish.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.envisage.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.flammkuchen.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.h5io.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.layoutparser.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.markitdown.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mayavi.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mdtraj.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.meshtastic.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mlcroissant.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mne.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pandantic.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pandas-stubs.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pandera.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pdfplumber.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.pyseries.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.unstructured-inference.x86_64-linux</li>
-<li>pkgsRocm.tocpdf.x86_64-linux</li>
-<li>python314Packages.apptools.aarch64-darwin</li>
-<li>python314Packages.apptools.aarch64-linux</li>
-<li>python314Packages.apptools.x86_64-linux</li>
-<li>python314Packages.deepdish.aarch64-darwin</li>
-<li>python314Packages.deepdish.aarch64-linux</li>
-<li>python314Packages.deepdish.x86_64-linux</li>
-<li>python314Packages.dm-sonnet.x86_64-linux</li>
-<li>python314Packages.envisage.aarch64-darwin</li>
-<li>python314Packages.envisage.aarch64-linux</li>
-<li>python314Packages.envisage.x86_64-linux</li>
-<li>python314Packages.flammkuchen.aarch64-darwin</li>
-<li>python314Packages.flammkuchen.aarch64-linux</li>
-<li>python314Packages.flammkuchen.x86_64-linux</li>
-<li>python314Packages.h5io.aarch64-darwin</li>
-<li>python314Packages.h5io.aarch64-linux</li>
-<li>python314Packages.h5io.x86_64-linux</li>
-<li>python314Packages.layoutparser.aarch64-darwin</li>
-<li>python314Packages.layoutparser.x86_64-linux</li>
-<li>python314Packages.markitdown.x86_64-linux</li>
-<li>python314Packages.mayavi.aarch64-linux</li>
-<li>python314Packages.mayavi.x86_64-linux</li>
-<li>python314Packages.mdtraj.aarch64-darwin</li>
-<li>python314Packages.mdtraj.aarch64-linux</li>
-<li>python314Packages.mdtraj.x86_64-linux</li>
-<li>python314Packages.meshtastic.x86_64-linux</li>
-<li>python314Packages.mne.aarch64-darwin</li>
-<li>python314Packages.mne.aarch64-linux</li>
-<li>python314Packages.mne.x86_64-linux</li>
-<li>python314Packages.pandantic.aarch64-darwin</li>
-<li>python314Packages.pandantic.x86_64-linux</li>
-<li>python314Packages.pandas-stubs.x86_64-linux</li>
-<li>python314Packages.pandera.x86_64-linux</li>
-<li>python314Packages.pdfplumber.x86_64-linux</li>
-<li>python314Packages.pyseries.aarch64-linux</li>
-<li>python314Packages.pyseries.x86_64-linux</li>
-<li>python314Packages.stytra.aarch64-darwin</li>
-<li>python314Packages.unstructured-inference.x86_64-linux</li>
-<li>smbcrawler.aarch64-darwin</li>
-<li>smbcrawler.x86_64-linux</li>
-<li>tocpdf.x86_64-linux</li>
-<li>unstructured-api.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>152</td>
 </tr>
 <tr>
 <td>
@@ -124979,6 +120423,47 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-darwin python3.14-pytest-test-utils-0.1.0</tt></summary>
+<ul>
+<li>dvc-with-remotes.aarch64-darwin</li>
+<li>dvc-with-remotes.aarch64-linux</li>
+<li>dvc-with-remotes.x86_64-linux</li>
+<li>dvc.aarch64-darwin</li>
+<li>dvc.aarch64-linux</li>
+<li>dvc.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mmcv.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mmengine.x86_64-linux</li>
+<li>python314Packages.dvc-hdfs.aarch64-darwin</li>
+<li>python314Packages.dvc-hdfs.aarch64-linux</li>
+<li>python314Packages.dvc-hdfs.x86_64-linux</li>
+<li>python314Packages.dvc-render.aarch64-darwin</li>
+<li>python314Packages.dvc-render.aarch64-linux</li>
+<li>python314Packages.dvc-render.x86_64-linux</li>
+<li>python314Packages.dvc-task.aarch64-darwin</li>
+<li>python314Packages.dvc-task.aarch64-linux</li>
+<li>python314Packages.dvc-task.x86_64-linux</li>
+<li>python314Packages.dvc.aarch64-darwin</li>
+<li>python314Packages.dvc.aarch64-linux</li>
+<li>python314Packages.dvc.x86_64-linux</li>
+<li>python314Packages.dvclive.aarch64-darwin</li>
+<li>python314Packages.dvclive.aarch64-linux</li>
+<li>python314Packages.dvclive.x86_64-linux</li>
+<li>python314Packages.gto.aarch64-darwin</li>
+<li>python314Packages.gto.aarch64-linux</li>
+<li>python314Packages.gto.x86_64-linux</li>
+<li>python314Packages.mmcv.aarch64-darwin</li>
+<li>python314Packages.mmcv.aarch64-linux</li>
+<li>python314Packages.mmcv.x86_64-linux</li>
+<li>python314Packages.mmengine.aarch64-darwin</li>
+<li>python314Packages.mmengine.aarch64-linux</li>
+<li>python314Packages.mmengine.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>61</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/357341984'>aarch64-darwin zig-0.16.0</a></tt></summary>
 <ul>
 <li>arocc.aarch64-darwin</li>
@@ -125106,44 +120591,6 @@ Built for evals:
 </details>
 </td>
 <td>59</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>aarch64-darwin python3.14-pytest-test-utils-0.1.0</tt></summary>
-<ul>
-<li>dvc-with-remotes.aarch64-darwin</li>
-<li>dvc-with-remotes.x86_64-linux</li>
-<li>dvc.aarch64-darwin</li>
-<li>dvc.aarch64-linux</li>
-<li>dvc.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mmcv.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mmengine.x86_64-linux</li>
-<li>python314Packages.dvc-hdfs.aarch64-darwin</li>
-<li>python314Packages.dvc-hdfs.aarch64-linux</li>
-<li>python314Packages.dvc-hdfs.x86_64-linux</li>
-<li>python314Packages.dvc-render.aarch64-darwin</li>
-<li>python314Packages.dvc-render.aarch64-linux</li>
-<li>python314Packages.dvc-render.x86_64-linux</li>
-<li>python314Packages.dvc-task.aarch64-darwin</li>
-<li>python314Packages.dvc-task.aarch64-linux</li>
-<li>python314Packages.dvc-task.x86_64-linux</li>
-<li>python314Packages.dvc.aarch64-darwin</li>
-<li>python314Packages.dvc.aarch64-linux</li>
-<li>python314Packages.dvc.x86_64-linux</li>
-<li>python314Packages.dvclive.aarch64-darwin</li>
-<li>python314Packages.dvclive.aarch64-linux</li>
-<li>python314Packages.dvclive.x86_64-linux</li>
-<li>python314Packages.gto.aarch64-darwin</li>
-<li>python314Packages.gto.aarch64-linux</li>
-<li>python314Packages.gto.x86_64-linux</li>
-<li>python314Packages.mmcv.aarch64-darwin</li>
-<li>python314Packages.mmcv.x86_64-linux</li>
-<li>python314Packages.mmengine.aarch64-darwin</li>
-<li>python314Packages.mmengine.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>56</td>
 </tr>
 <tr>
 <td>
@@ -125307,6 +120754,43 @@ Built for evals:
 <li>chickenPackages_6.chickenEggs.thread-utils.x86_64-linux</li>
 <li>chickenPackages_6.chickenEggs.timed-resource.x86_64-linux</li>
 <li>chickenPackages_6.chickenEggs.totp.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>48</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/357870677'>aarch64-linux lix-2.96.0</a></tt></summary>
+<ul>
+<li>lixPackageSets.latest.colmena.aarch64-linux</li>
+<li>lixPackageSets.latest.nil.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-direnv.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-du.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-eval-jobs.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-fast-build.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-init.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-serve-ng.aarch64-linux</li>
+<li>lixPackageSets.latest.nix-update.aarch64-linux</li>
+<li>lixPackageSets.latest.nixos-anywhere.aarch64-linux</li>
+<li>lixPackageSets.latest.nixos-rebuild.aarch64-linux</li>
+<li>lixPackageSets.latest.nixpkgs-review.aarch64-linux</li>
+<li>lixPackageSets.latest.nixpkgs-reviewFull.aarch64-linux</li>
+<li>lixPackageSets.latest.nurl.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.colmena.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nil.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-direnv.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-du.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-eval-jobs.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-fast-build.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-init.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-serve-ng.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nix-update.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nixos-anywhere.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nixos-rebuild.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nixpkgs-review.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nixpkgs-reviewFull.aarch64-linux</li>
+<li>lixPackageSets.lix_2_96.nurl.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -125678,6 +121162,33 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-linux python3.14-flask-session-0.8.0</tt></summary>
+<ul>
+<li>canaille.aarch64-linux</li>
+<li>canaille.x86_64-linux</li>
+<li>liberaforms.aarch64-linux</li>
+<li>liberaforms.x86_64-linux</li>
+<li>libretranslate.aarch64-darwin</li>
+<li>libretranslate.aarch64-linux</li>
+<li>libretranslate.x86_64-linux</li>
+<li>pkgsRocm.libretranslate.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.libretranslate.x86_64-linux</li>
+<li>powerdns-admin.aarch64-darwin</li>
+<li>powerdns-admin.aarch64-linux</li>
+<li>powerdns-admin.x86_64-linux</li>
+<li>python314Packages.flask-session-captcha.aarch64-darwin</li>
+<li>python314Packages.flask-session-captcha.aarch64-linux</li>
+<li>python314Packages.flask-session-captcha.x86_64-linux</li>
+<li>python314Packages.libretranslate.aarch64-darwin</li>
+<li>python314Packages.libretranslate.aarch64-linux</li>
+<li>python314Packages.libretranslate.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>42</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/357278583'>aarch64-darwin ddc-core-0.4.3.1</a></tt></summary>
 <ul>
 <li>haskellPackages.ddc-core-babel.aarch64-darwin</li>
@@ -125732,6 +121243,57 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077443'>aarch64-linux python3.14-langchain-openai-1.8.0</a></tt></summary>
+<ul>
+<li>mlflow-server.aarch64-linux</li>
+<li>pkgsRocm.python3Packages.daft.x86_64-linux</li>
+<li>python314Packages.daft.aarch64-linux</li>
+<li>python314Packages.daft.x86_64-linux</li>
+<li>python314Packages.databricks-sdk.aarch64-darwin</li>
+<li>python314Packages.databricks-sdk.aarch64-linux</li>
+<li>python314Packages.databricks-sdk.x86_64-linux</li>
+<li>python314Packages.langchain-aws.aarch64-linux</li>
+<li>python314Packages.langchain-aws.x86_64-linux</li>
+<li>python314Packages.langchain-classic.aarch64-darwin</li>
+<li>python314Packages.langchain-classic.aarch64-linux</li>
+<li>python314Packages.langchain-classic.x86_64-linux</li>
+<li>python314Packages.langchain-community.aarch64-darwin</li>
+<li>python314Packages.langchain-community.aarch64-linux</li>
+<li>python314Packages.langchain-community.x86_64-linux</li>
+<li>python314Packages.langchain-deepseek.aarch64-darwin</li>
+<li>python314Packages.langchain-deepseek.aarch64-linux</li>
+<li>python314Packages.langchain-deepseek.x86_64-linux</li>
+<li>python314Packages.langchain-mongodb.aarch64-darwin</li>
+<li>python314Packages.langchain-mongodb.aarch64-linux</li>
+<li>python314Packages.langchain-mongodb.x86_64-linux</li>
+<li>python314Packages.langchain-sail.aarch64-darwin</li>
+<li>python314Packages.langchain-sail.aarch64-linux</li>
+<li>python314Packages.langchain-sail.x86_64-linux</li>
+<li>python314Packages.langchain-xai.aarch64-darwin</li>
+<li>python314Packages.langchain-xai.aarch64-linux</li>
+<li>python314Packages.langchain-xai.x86_64-linux</li>
+<li>python314Packages.langgraph-checkpoint-mongodb.aarch64-darwin</li>
+<li>python314Packages.langgraph-checkpoint-mongodb.aarch64-linux</li>
+<li>python314Packages.langgraph-checkpoint-mongodb.x86_64-linux</li>
+<li>python314Packages.langgraph-store-mongodb.aarch64-darwin</li>
+<li>python314Packages.langgraph-store-mongodb.aarch64-linux</li>
+<li>python314Packages.langgraph-store-mongodb.x86_64-linux</li>
+<li>python314Packages.mlflow-skinny.aarch64-darwin</li>
+<li>python314Packages.mlflow-skinny.aarch64-linux</li>
+<li>python314Packages.mlflow-skinny.x86_64-linux</li>
+<li>python314Packages.mlflow-tracing.aarch64-darwin</li>
+<li>python314Packages.mlflow-tracing.aarch64-linux</li>
+<li>python314Packages.mlflow-tracing.x86_64-linux</li>
+<li>python314Packages.mlflow.aarch64-linux</li>
+<li>python314Packages.sagemaker-mlflow.aarch64-linux</li>
+<li>python314Packages.sagemaker-mlflow.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>42</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-darwin python3.14-repoze-lru-0.8</tt></summary>
 <ul>
 <li>python314Packages.cornice.aarch64-darwin</li>
@@ -125779,24 +121341,24 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-linux python3.14-flask-session-0.8.0</tt></summary>
+<details><summary><tt>aarch64-linux python3.14-pykeepass-4.2.0</tt></summary>
 <ul>
-<li>canaille.aarch64-linux</li>
-<li>canaille.x86_64-linux</li>
-<li>liberaforms.aarch64-linux</li>
-<li>liberaforms.x86_64-linux</li>
-<li>libretranslate.aarch64-darwin</li>
-<li>libretranslate.x86_64-linux</li>
-<li>pkgsRocm.libretranslate.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.libretranslate.x86_64-linux</li>
-<li>powerdns-admin.aarch64-darwin</li>
-<li>powerdns-admin.aarch64-linux</li>
-<li>powerdns-admin.x86_64-linux</li>
-<li>python314Packages.flask-session-captcha.aarch64-darwin</li>
-<li>python314Packages.flask-session-captcha.aarch64-linux</li>
-<li>python314Packages.flask-session-captcha.x86_64-linux</li>
-<li>python314Packages.libretranslate.aarch64-darwin</li>
-<li>python314Packages.libretranslate.x86_64-linux</li>
+<li>gnome-secrets.aarch64-linux</li>
+<li>gnome-secrets.x86_64-linux</li>
+<li>keepmenu.aarch64-linux</li>
+<li>keepmenu.x86_64-linux</li>
+<li>keepwn.aarch64-darwin</li>
+<li>keepwn.aarch64-linux</li>
+<li>keepwn.x86_64-linux</li>
+<li>passExtensions.pass-import.aarch64-darwin</li>
+<li>passExtensions.pass-import.aarch64-linux</li>
+<li>passExtensions.pass-import.x86_64-linux</li>
+<li>python314Packages.bundlewrap-keepass.aarch64-darwin</li>
+<li>python314Packages.bundlewrap-keepass.aarch64-linux</li>
+<li>python314Packages.bundlewrap-keepass.x86_64-linux</li>
+<li>qutebrowser.aarch64-darwin</li>
+<li>qutebrowser.aarch64-linux</li>
+<li>qutebrowser.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -125831,35 +121393,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/357870677'>aarch64-linux lix-2.96.0</a></tt></summary>
-<ul>
-<li>lixPackageSets.latest.colmena.aarch64-linux</li>
-<li>lixPackageSets.latest.nil.aarch64-linux</li>
-<li>lixPackageSets.latest.nix-du.aarch64-linux</li>
-<li>lixPackageSets.latest.nix-eval-jobs.aarch64-linux</li>
-<li>lixPackageSets.latest.nix-fast-build.aarch64-linux</li>
-<li>lixPackageSets.latest.nix-init.aarch64-linux</li>
-<li>lixPackageSets.latest.nix-serve-ng.aarch64-linux</li>
-<li>lixPackageSets.latest.nixos-anywhere.aarch64-linux</li>
-<li>lixPackageSets.latest.nixos-rebuild.aarch64-linux</li>
-<li>lixPackageSets.latest.nurl.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.colmena.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nil.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nix-du.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nix-eval-jobs.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nix-fast-build.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nix-init.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nix-serve-ng.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nixos-anywhere.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nixos-rebuild.aarch64-linux</li>
-<li>lixPackageSets.lix_2_96.nurl.aarch64-linux</li>
-</ul>
-</details>
-</td>
-<td>40</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-darwin vvenc-1.14.0</tt></summary>
 <ul>
 <li>auto-editor.aarch64-darwin</li>
@@ -125884,30 +121417,6 @@ Built for evals:
 <li>restream.aarch64-darwin</li>
 <li>szurubooru.server.aarch64-darwin</li>
 <li>tone.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>39</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-pykeepass-4.2.0</tt></summary>
-<ul>
-<li>gnome-secrets.x86_64-linux</li>
-<li>keepmenu.aarch64-linux</li>
-<li>keepmenu.x86_64-linux</li>
-<li>keepwn.aarch64-darwin</li>
-<li>keepwn.aarch64-linux</li>
-<li>keepwn.x86_64-linux</li>
-<li>passExtensions.pass-import.aarch64-darwin</li>
-<li>passExtensions.pass-import.aarch64-linux</li>
-<li>passExtensions.pass-import.x86_64-linux</li>
-<li>python314Packages.bundlewrap-keepass.aarch64-darwin</li>
-<li>python314Packages.bundlewrap-keepass.aarch64-linux</li>
-<li>python314Packages.bundlewrap-keepass.x86_64-linux</li>
-<li>qutebrowser.aarch64-darwin</li>
-<li>qutebrowser.aarch64-linux</li>
-<li>qutebrowser.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -126167,6 +121676,27 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-darwin python3.14-flask-principal-0.5.0</tt></summary>
+<ul>
+<li>calibre-web.aarch64-darwin</li>
+<li>calibre-web.aarch64-linux</li>
+<li>calibre-web.x86_64-linux</li>
+<li>pgadmin4-desktopmode.aarch64-darwin</li>
+<li>pgadmin4-desktopmode.aarch64-linux</li>
+<li>pgadmin4-desktopmode.x86_64-linux</li>
+<li>pgadmin4.aarch64-darwin</li>
+<li>pgadmin4.aarch64-linux</li>
+<li>pgadmin4.x86_64-linux</li>
+<li>python314Packages.flask-security.aarch64-darwin</li>
+<li>python314Packages.flask-security.aarch64-linux</li>
+<li>python314Packages.flask-security.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>28</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/357277021'>aarch64-darwin spire-server-0.1.0.1</a></tt></summary>
 <ul>
 <li>haskellPackages.acolyte-grpc.aarch64-darwin</li>
@@ -126320,38 +121850,24 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077446'>x86_64-linux python3.14-langchain-openai-1.8.0</a></tt></summary>
+<details><summary><tt>x86_64-linux python3.14-mwcli-0.0.3</tt></summary>
 <ul>
-<li>pkgsRocm.python3Packages.daft.x86_64-linux</li>
-<li>python314Packages.daft.x86_64-linux</li>
-<li>python314Packages.databricks-sdk.aarch64-darwin</li>
-<li>python314Packages.databricks-sdk.x86_64-linux</li>
-<li>python314Packages.langchain-aws.x86_64-linux</li>
-<li>python314Packages.langchain-classic.aarch64-darwin</li>
-<li>python314Packages.langchain-classic.x86_64-linux</li>
-<li>python314Packages.langchain-community.aarch64-darwin</li>
-<li>python314Packages.langchain-community.x86_64-linux</li>
-<li>python314Packages.langchain-deepseek.aarch64-darwin</li>
-<li>python314Packages.langchain-deepseek.x86_64-linux</li>
-<li>python314Packages.langchain-mongodb.aarch64-darwin</li>
-<li>python314Packages.langchain-mongodb.x86_64-linux</li>
-<li>python314Packages.langchain-sail.aarch64-darwin</li>
-<li>python314Packages.langchain-sail.x86_64-linux</li>
-<li>python314Packages.langchain-xai.aarch64-darwin</li>
-<li>python314Packages.langchain-xai.x86_64-linux</li>
-<li>python314Packages.langgraph-checkpoint-mongodb.aarch64-darwin</li>
-<li>python314Packages.langgraph-checkpoint-mongodb.x86_64-linux</li>
-<li>python314Packages.langgraph-store-mongodb.aarch64-darwin</li>
-<li>python314Packages.langgraph-store-mongodb.x86_64-linux</li>
-<li>python314Packages.mlflow-skinny.aarch64-darwin</li>
-<li>python314Packages.mlflow-skinny.x86_64-linux</li>
-<li>python314Packages.mlflow-tracing.aarch64-darwin</li>
-<li>python314Packages.mlflow-tracing.x86_64-linux</li>
-<li>python314Packages.sagemaker-mlflow.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.clu.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.tensorflow-datasets.x86_64-linux</li>
+<li>python314Packages.clu.aarch64-linux</li>
+<li>python314Packages.clu.x86_64-linux</li>
+<li>python314Packages.dm-sonnet.aarch64-linux</li>
+<li>python314Packages.dm-sonnet.x86_64-linux</li>
+<li>python314Packages.mwxml.aarch64-darwin</li>
+<li>python314Packages.mwxml.aarch64-linux</li>
+<li>python314Packages.mwxml.x86_64-linux</li>
+<li>python314Packages.tensorflow-datasets.aarch64-linux</li>
+<li>python314Packages.tensorflow-datasets.x86_64-linux</li>
 </ul>
 </details>
 </td>
-<td>26</td>
+<td>27</td>
 </tr>
 <tr>
 <td>
@@ -126368,6 +121884,26 @@ Built for evals:
 </details>
 </td>
 <td>25</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-linux python3.14-podman-5.8.0</tt></summary>
+<ul>
+<li>apx-gui.aarch64-linux</li>
+<li>apx-gui.x86_64-linux</li>
+<li>kolla.aarch64-darwin</li>
+<li>kolla.aarch64-linux</li>
+<li>kolla.x86_64-linux</li>
+<li>litellm.aarch64-darwin</li>
+<li>litellm.aarch64-linux</li>
+<li>litellm.x86_64-linux</li>
+<li>python314Packages.llm-sandbox.aarch64-darwin</li>
+<li>python314Packages.llm-sandbox.aarch64-linux</li>
+<li>python314Packages.llm-sandbox.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>24</td>
 </tr>
 <tr>
 <td>
@@ -126494,43 +122030,6 @@ Built for evals:
 <li>ghidra-extensions.ghidraninja-ghidra-scripts.aarch64-darwin</li>
 <li>ghidra-extensions.ghidraninja-ghidra-scripts.aarch64-linux</li>
 <li>ghidra-extensions.ghidraninja-ghidra-scripts.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>22</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>aarch64-darwin python3.14-flask-principal-0.5.0</tt></summary>
-<ul>
-<li>calibre-web.aarch64-darwin</li>
-<li>calibre-web.aarch64-linux</li>
-<li>calibre-web.x86_64-linux</li>
-<li>pgadmin4-desktopmode.aarch64-darwin</li>
-<li>pgadmin4-desktopmode.x86_64-linux</li>
-<li>pgadmin4.aarch64-darwin</li>
-<li>pgadmin4.x86_64-linux</li>
-<li>python314Packages.flask-security.aarch64-darwin</li>
-<li>python314Packages.flask-security.aarch64-linux</li>
-<li>python314Packages.flask-security.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>22</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-mwcli-0.0.3</tt></summary>
-<ul>
-<li>pkgsRocm.python3Packages.clu.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.tensorflow-datasets.x86_64-linux</li>
-<li>python314Packages.clu.x86_64-linux</li>
-<li>python314Packages.dm-sonnet.x86_64-linux</li>
-<li>python314Packages.mwxml.aarch64-darwin</li>
-<li>python314Packages.mwxml.aarch64-linux</li>
-<li>python314Packages.mwxml.x86_64-linux</li>
-<li>python314Packages.tensorflow-datasets.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -126698,24 +122197,6 @@ Built for evals:
 </details>
 </td>
 <td>20</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>aarch64-linux python3.14-podman-5.8.0</tt></summary>
-<ul>
-<li>apx-gui.aarch64-linux</li>
-<li>apx-gui.x86_64-linux</li>
-<li>kolla.aarch64-darwin</li>
-<li>kolla.aarch64-linux</li>
-<li>kolla.x86_64-linux</li>
-<li>litellm.aarch64-darwin</li>
-<li>litellm.x86_64-linux</li>
-<li>python314Packages.llm-sandbox.aarch64-darwin</li>
-<li>python314Packages.llm-sandbox.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>19</td>
 </tr>
 <tr>
 <td>
@@ -126993,6 +122474,30 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-darwin npm-lockfile-fix-0.1.1</tt></summary>
+<ul>
+<li>code-server.aarch64-darwin</li>
+<li>code-server.aarch64-linux</li>
+<li>code-server.x86_64-linux</li>
+<li>drawio-headless.aarch64-darwin</li>
+<li>drawio-headless.aarch64-linux</li>
+<li>drawio-headless.x86_64-linux</li>
+<li>drawio.aarch64-darwin</li>
+<li>drawio.aarch64-linux</li>
+<li>drawio.x86_64-linux</li>
+<li>pandoc-drawio-filter.aarch64-darwin</li>
+<li>pandoc-drawio-filter.aarch64-linux</li>
+<li>pandoc-drawio-filter.x86_64-linux</li>
+<li>python314Packages.mkdocs-drawio-exporter.aarch64-darwin</li>
+<li>python314Packages.mkdocs-drawio-exporter.aarch64-linux</li>
+<li>python314Packages.mkdocs-drawio-exporter.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>17</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-darwin protobuf-30.2</tt></summary>
 <ul>
 <li>dependency-track.aarch64-darwin</li>
@@ -127038,6 +122543,25 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-linux or-tools-9.15</tt></summary>
+<ul>
+<li>librelane.aarch64-linux</li>
+<li>librelane.x86_64-linux</li>
+<li>openroad.aarch64-linux</li>
+<li>openroad.x86_64-linux</li>
+<li>python314Packages.ortools.aarch64-linux</li>
+<li>python314Packages.ortools.x86_64-linux</li>
+<li>python314Packages.slothy.aarch64-linux</li>
+<li>python314Packages.slothy.x86_64-linux</li>
+<li>slothy.aarch64-linux</li>
+<li>slothy.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>16</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-darwin python3.14-hid-parser-0.1.0</tt></summary>
 <ul>
 <li>logitech-udev-rules.aarch64-darwin</li>
@@ -127046,6 +122570,24 @@ Built for evals:
 <li>solaar.aarch64-darwin</li>
 <li>solaar.aarch64-linux</li>
 <li>solaar.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>16</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-darwin python3.14-jamo-0.4.1</tt></summary>
+<ul>
+<li>python314Packages.epitran.aarch64-darwin</li>
+<li>python314Packages.epitran.aarch64-linux</li>
+<li>python314Packages.epitran.x86_64-linux</li>
+<li>python314Packages.g2pkk.aarch64-darwin</li>
+<li>python314Packages.g2pkk.aarch64-linux</li>
+<li>python314Packages.g2pkk.x86_64-linux</li>
+<li>tts.aarch64-darwin</li>
+<li>tts.aarch64-linux</li>
+<li>tts.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -127206,23 +122748,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin python3.14-jamo-0.4.1</tt></summary>
-<ul>
-<li>python314Packages.epitran.aarch64-darwin</li>
-<li>python314Packages.epitran.aarch64-linux</li>
-<li>python314Packages.epitran.x86_64-linux</li>
-<li>python314Packages.g2pkk.aarch64-darwin</li>
-<li>python314Packages.g2pkk.aarch64-linux</li>
-<li>python314Packages.g2pkk.x86_64-linux</li>
-<li>tts.aarch64-darwin</li>
-<li>tts.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>15</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-darwin zig-0.15.2</tt></summary>
 <ul>
 <li>bold.aarch64-darwin</li>
@@ -127337,23 +122862,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux or-tools-9.15</tt></summary>
-<ul>
-<li>librelane.x86_64-linux</li>
-<li>openroad.x86_64-linux</li>
-<li>python314Packages.ortools.aarch64-linux</li>
-<li>python314Packages.ortools.x86_64-linux</li>
-<li>python314Packages.slothy.aarch64-linux</li>
-<li>python314Packages.slothy.x86_64-linux</li>
-<li>slothy.aarch64-linux</li>
-<li>slothy.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>14</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>x86_64-linux llama-cpp-1.2.0</tt></summary>
 <ul>
 <li>pkgsRocm.ramalama.x86_64-linux</li>
@@ -127406,26 +122914,6 @@ Built for evals:
 <li>glsl_analyzer.aarch64-darwin</li>
 <li>outfieldr.aarch64-darwin</li>
 <li>zls_0_14.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>13</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>aarch64-darwin npm-lockfile-fix-0.1.1</tt></summary>
-<ul>
-<li>code-server.aarch64-darwin</li>
-<li>code-server.aarch64-linux</li>
-<li>code-server.x86_64-linux</li>
-<li>drawio-headless.aarch64-darwin</li>
-<li>drawio-headless.x86_64-linux</li>
-<li>drawio.aarch64-darwin</li>
-<li>drawio.x86_64-linux</li>
-<li>pandoc-drawio-filter.aarch64-darwin</li>
-<li>pandoc-drawio-filter.x86_64-linux</li>
-<li>python314Packages.mkdocs-drawio-exporter.aarch64-darwin</li>
-<li>python314Packages.mkdocs-drawio-exporter.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -127781,6 +123269,27 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077306'>x86_64-linux python3.14-arviz-plots-1.4.0</a></tt></summary>
+<ul>
+<li>pkgsRocm.python3Packages.bambi.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.nutpie.x86_64-linux</li>
+<li>python314Packages.arviz.aarch64-linux</li>
+<li>python314Packages.arviz.x86_64-linux</li>
+<li>python314Packages.bambi.aarch64-linux</li>
+<li>python314Packages.bambi.x86_64-linux</li>
+<li>python314Packages.corner.aarch64-linux</li>
+<li>python314Packages.corner.x86_64-linux</li>
+<li>python314Packages.nutpie.aarch64-linux</li>
+<li>python314Packages.nutpie.x86_64-linux</li>
+<li>python314Packages.pymc.aarch64-linux</li>
+<li>python314Packages.pymc.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>12</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-linux python3.14-paypalhttp-1.0.0</tt></summary>
 <ul>
 <li>pretix.aarch64-linux</li>
@@ -127801,6 +123310,27 @@ Built for evals:
 <li>python314Packages.kaldi-active-grammar.x86_64-linux</li>
 <li>python315Packages.kaldi-active-grammar.aarch64-linux</li>
 <li>python315Packages.kaldi-active-grammar.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>12</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077754'>aarch64-linux yosys-0.72</a></tt></summary>
+<ul>
+<li>python315Packages.amaranth-boards.aarch64-linux</li>
+<li>python315Packages.amaranth-boards.x86_64-linux</li>
+<li>python315Packages.amaranth-soc.aarch64-linux</li>
+<li>python315Packages.amaranth-soc.x86_64-linux</li>
+<li>python315Packages.amaranth.aarch64-linux</li>
+<li>python315Packages.amaranth.x86_64-linux</li>
+<li>python315Packages.edalize.aarch64-linux</li>
+<li>python315Packages.edalize.x86_64-linux</li>
+<li>python315Packages.luna-soc.aarch64-linux</li>
+<li>python315Packages.luna-soc.x86_64-linux</li>
+<li>python315Packages.luna-usb.aarch64-linux</li>
+<li>python315Packages.luna-usb.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -127942,6 +123472,18 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-darwin python3.13-pydantic-1.10.27</tt></summary>
+<ul>
+<li>krr.aarch64-darwin</li>
+<li>krr.aarch64-linux</li>
+<li>krr.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>11</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-darwin pocketsphinx-5.1.1</tt></summary>
 <ul>
 <li>lacus.aarch64-darwin</li>
@@ -127952,6 +123494,24 @@ Built for evals:
 <li>python314Packages.pypasser.aarch64-darwin</li>
 <li>python314Packages.tami4edgeapi.aarch64-darwin</li>
 <li>smbcrawler.aarch64-darwin</li>
+</ul>
+</details>
+</td>
+<td>11</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>x86_64-linux python3.14-apache-beam-2.77.0</tt></summary>
+<ul>
+<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
+<li>pkgsRocm.python3Packages.mlcroissant.x86_64-linux</li>
+<li>python314Packages.clu.aarch64-linux</li>
+<li>python314Packages.clu.x86_64-linux</li>
+<li>python314Packages.dm-sonnet.aarch64-linux</li>
+<li>python314Packages.dm-sonnet.x86_64-linux</li>
+<li>python314Packages.mlcroissant.aarch64-linux</li>
+<li>python314Packages.mlcroissant.x86_64-linux</li>
+<li>python314Packages.tensorflow-datasets.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -128214,6 +123774,37 @@ Built for evals:
 <ul>
 <li>autopush-rs.aarch64-linux</li>
 <li>autopush-rs.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>9</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-darwin python3.14-oelint-parser-8.14.0</tt></summary>
+<ul>
+<li>bitbake-language-server.aarch64-darwin</li>
+<li>bitbake-language-server.aarch64-linux</li>
+<li>bitbake-language-server.x86_64-linux</li>
+<li>oelint-adv.aarch64-darwin</li>
+<li>oelint-adv.aarch64-linux</li>
+<li>oelint-adv.x86_64-linux</li>
+<li>python314Packages.oelint-data.aarch64-darwin</li>
+<li>python314Packages.oelint-data.aarch64-linux</li>
+<li>python314Packages.oelint-data.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>9</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-darwin python3.14-modal-1.6.2</tt></summary>
+<ul>
+<li>cartography.aarch64-darwin</li>
+<li>cartography.aarch64-linux</li>
+<li>cartography.x86_64-linux</li>
+<li>python314Packages.openai-agents.aarch64-darwin</li>
 </ul>
 </details>
 </td>
@@ -128585,17 +124176,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin python3.13-pydantic-1.10.27</tt></summary>
-<ul>
-<li>krr.aarch64-darwin</li>
-<li>krr.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>8</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>x86_64-linux python3.14-mslk-1.4.0</tt></summary>
 <ul>
 <li>pkgsRocm.python3Packages.kserve.x86_64-linux</li>
@@ -128944,15 +124524,12 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin python3.14-oelint-parser-8.14.0</tt></summary>
+<details><summary><tt>aarch64-linux source</tt></summary>
 <ul>
-<li>bitbake-language-server.aarch64-darwin</li>
-<li>bitbake-language-server.x86_64-linux</li>
-<li>oelint-adv.aarch64-darwin</li>
-<li>oelint-adv.x86_64-linux</li>
-<li>python314Packages.oelint-data.aarch64-darwin</li>
-<li>python314Packages.oelint-data.aarch64-linux</li>
-<li>python314Packages.oelint-data.x86_64-linux</li>
+<li>open-suite.aarch64-linux</li>
+<li>open-suite.x86_64-linux</li>
+<li>rogcat.aarch64-linux</li>
+<li>rogcat.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -128979,6 +124556,22 @@ Built for evals:
 <li>froide-govplan.x86_64-linux</li>
 <li>froide.aarch64-linux</li>
 <li>froide.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>7</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358021285'>aarch64-linux python3.14-pypdf-7.4.2</a></tt></summary>
+<ul>
+<li>froide-govplan.aarch64-linux</li>
+<li>froide.aarch64-linux</li>
+<li>litellm.aarch64-linux</li>
+<li>maigret.aarch64-linux</li>
+<li>open-terminal.aarch64-linux</li>
+<li>python314Packages.llama-index-readers-file.aarch64-linux</li>
+<li>python314Packages.llama-index-readers-s3.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -129017,36 +124610,6 @@ Built for evals:
 <li>pkgsRocm.rembg.x86_64-linux</li>
 <li>rembg.aarch64-linux</li>
 <li>rembg.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>7</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077306'>x86_64-linux python3.14-arviz-plots-1.4.0</a></tt></summary>
-<ul>
-<li>pkgsRocm.python3Packages.bambi.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.nutpie.x86_64-linux</li>
-<li>python314Packages.arviz.x86_64-linux</li>
-<li>python314Packages.bambi.x86_64-linux</li>
-<li>python314Packages.corner.x86_64-linux</li>
-<li>python314Packages.nutpie.x86_64-linux</li>
-<li>python314Packages.pymc.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>7</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-apache-beam-2.77.0</tt></summary>
-<ul>
-<li>pkgsRocm.python3Packages.dm-sonnet.x86_64-linux</li>
-<li>pkgsRocm.python3Packages.mlcroissant.x86_64-linux</li>
-<li>python314Packages.clu.x86_64-linux</li>
-<li>python314Packages.dm-sonnet.x86_64-linux</li>
-<li>python314Packages.mlcroissant.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -129166,18 +124729,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux source</tt></summary>
-<ul>
-<li>open-suite.x86_64-linux</li>
-<li>rogcat.aarch64-linux</li>
-<li>rogcat.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>6</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-linux python3.14-sqlalchemy-jsonfield-1.0.3</tt></summary>
 <ul>
 <li>apache-airflow.aarch64-linux</li>
@@ -129189,11 +124740,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin python3.14-modal-1.6.2</tt></summary>
+<details><summary><tt>aarch64-linux python3.14-django-dramatiq-postgres-2026.5.6</tt></summary>
 <ul>
-<li>cartography.aarch64-darwin</li>
-<li>cartography.x86_64-linux</li>
-<li>python314Packages.openai-agents.aarch64-darwin</li>
+<li>authentik.aarch64-linux</li>
+<li>authentik.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -129288,21 +124838,6 @@ Built for evals:
 <ul>
 <li>flow.aarch64-darwin</li>
 <li>ocamlformat_0_27_0.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>6</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358021285'>aarch64-linux python3.14-pypdf-7.4.2</a></tt></summary>
-<ul>
-<li>froide-govplan.aarch64-linux</li>
-<li>froide.aarch64-linux</li>
-<li>maigret.aarch64-linux</li>
-<li>open-terminal.aarch64-linux</li>
-<li>python314Packages.llama-index-readers-file.aarch64-linux</li>
-<li>python314Packages.llama-index-readers-s3.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -130062,6 +125597,21 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077366'>x86_64-linux python3.14-plum-dispatch-2.9.0</a></tt></summary>
+<ul>
+<li>pkgsRocm.python3Packages.fastai.x86_64-linux</li>
+<li>python314Packages.fastai.aarch64-darwin</li>
+<li>python314Packages.fastai.x86_64-linux</li>
+<li>python314Packages.fasttransform.aarch64-darwin</li>
+<li>python314Packages.fasttransform.aarch64-linux</li>
+<li>python314Packages.fasttransform.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>6</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-linux portmaster-desktop-2.2.9</tt></summary>
 <ul>
 <li>portmaster.aarch64-linux</li>
@@ -130160,6 +125710,21 @@ Built for evals:
 <li>python314Packages.item-synchronizer.aarch64-darwin</li>
 <li>python314Packages.item-synchronizer.aarch64-linux</li>
 <li>python314Packages.item-synchronizer.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>6</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077642'>aarch64-linux python3.14-pytest-shared-session-scope-0.5.2</a></tt></summary>
+<ul>
+<li>python314Packages.swh-export.aarch64-linux</li>
+<li>python314Packages.swh-scheduler.aarch64-linux</li>
+<li>python314Packages.swh-scheduler.x86_64-linux</li>
+<li>python314Packages.swh-storage.aarch64-linux</li>
+<li>python314Packages.swh-storage.x86_64-linux</li>
+<li>swh.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -130435,20 +126000,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077366'>x86_64-linux python3.14-plum-dispatch-2.9.0</a></tt></summary>
-<ul>
-<li>pkgsRocm.python3Packages.fastai.x86_64-linux</li>
-<li>python314Packages.fastai.aarch64-darwin</li>
-<li>python314Packages.fastai.x86_64-linux</li>
-<li>python314Packages.fasttransform.aarch64-darwin</li>
-<li>python314Packages.fasttransform.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>5</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-darwin python3.14-verilogae-24.0.2mob-unstable-2026-12-02</tt></summary>
 <ul>
 <li>python314Packages.dmt-core.aarch64-darwin</li>
@@ -130585,6 +126136,18 @@ Built for evals:
 <details><summary><tt>aarch64-darwin jolt-physics-5.6.0</tt></summary>
 <ul>
 <li>blender.aarch64-darwin</li>
+</ul>
+</details>
+</td>
+<td>4</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/357822942'>aarch64-linux python3.14-moto-5.2.7</a></tt></summary>
+<ul>
+<li>browsr.aarch64-linux</li>
+<li>python314Packages.awswrangler.aarch64-linux</li>
+<li>umap.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -130760,6 +126323,32 @@ Built for evals:
 <li>inkcut.x86_64-linux</li>
 <li>inkscape-extensions.inkcut.aarch64-linux</li>
 <li>inkscape-extensions.inkcut.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>4</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358076025'>aarch64-linux anki-26.11</a></tt></summary>
+<ul>
+<li>ki-ng.aarch64-linux</li>
+<li>ki-ng.x86_64-linux</li>
+<li>mnemosyne.aarch64-linux</li>
+<li>mnemosyne.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>4</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-linux python3.14-drf-standardized-errors-0.16.0</tt></summary>
+<ul>
+<li>lasuite-drive.aarch64-linux</li>
+<li>lasuite-drive.x86_64-linux</li>
+<li>weblate.aarch64-linux</li>
+<li>weblate.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -131682,9 +127271,9 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux python3.14-django-dramatiq-postgres-2026.5.6</tt></summary>
+<details><summary><tt>aarch64-darwin opentimelineio-0.18.1</tt></summary>
 <ul>
-<li>authentik.x86_64-linux</li>
+<li>blender.aarch64-darwin</li>
 </ul>
 </details>
 </td>
@@ -131692,9 +127281,11 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin opentimelineio-0.18.1</tt></summary>
+<details><summary><tt>aarch64-darwin nix-fetchers-2.35</tt></summary>
 <ul>
-<li>blender.aarch64-darwin</li>
+<li>devenv.aarch64-darwin</li>
+<li>devenv.aarch64-linux</li>
+<li>devenv.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -131717,6 +127308,18 @@ Built for evals:
 <details><summary><tt>aarch64-linux python3.14-cx-freeze-8.5.3</tt></summary>
 <ul>
 <li>easyabc.aarch64-linux</li>
+</ul>
+</details>
+</td>
+<td>3</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-darwin yamlpath-3.9.1</tt></summary>
+<ul>
+<li>gitlabform.aarch64-darwin</li>
+<li>gitlabform.aarch64-linux</li>
+<li>gitlabform.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -131871,10 +127474,9 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/357822942'>aarch64-linux python3.14-moto-5.2.7</a></tt></summary>
+<details><summary><tt><a href='https://hydra.nixos.org/build/357820721'>aarch64-darwin python3.14-elastic-transport-9.2.1</a></tt></summary>
 <ul>
-<li>python314Packages.awswrangler.aarch64-linux</li>
-<li>umap.aarch64-linux</li>
+<li>python314Packages.elasticsearch9.aarch64-darwin</li>
 </ul>
 </details>
 </td>
@@ -131882,9 +127484,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/357820721'>aarch64-darwin python3.14-elastic-transport-9.2.1</a></tt></summary>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358078113'>aarch64-linux python3.14-vllm-0.35.0</a></tt></summary>
 <ul>
-<li>python314Packages.elasticsearch9.aarch64-darwin</li>
+<li>python314Packages.kserve.aarch64-linux</li>
+<li>python314Packages.kserve.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132066,6 +127669,17 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-linux vikunja-frontend-2.9.1</tt></summary>
+<ul>
+<li>vikunja-desktop.aarch64-linux</li>
+<li>vikunja.aarch64-linux</li>
+</ul>
+</details>
+</td>
+<td>3</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt>aarch64-darwin cord-2.3.29</tt></summary>
 <ul>
 <li>vimPlugins.cord-nvim.aarch64-darwin</li>
@@ -132085,6 +127699,17 @@ Built for evals:
 </details>
 </td>
 <td>3</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-linux qui-web-1.40.0</tt></summary>
+<ul>
+<li>qui.aarch64-linux</li>
+<li>qui.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>2</td>
 </tr>
 <tr>
 <td>
@@ -132130,32 +127755,21 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-darwin nix-fetchers-2.35</tt></summary>
-<ul>
-<li>devenv.aarch64-darwin</li>
-<li>devenv.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>aarch64-darwin yamlpath-3.9.1</tt></summary>
-<ul>
-<li>gitlabform.aarch64-darwin</li>
-<li>gitlabform.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/358025441'>aarch64-darwin romkatv_libgit2-1.9.7</a></tt></summary>
 <ul>
 <li>gitstatus.aarch64-darwin</li>
 <li>zsh-powerlevel10k.aarch64-darwin</li>
+</ul>
+</details>
+</td>
+<td>2</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-linux python3.14-django-allauth-async-65.19.1.1</tt></summary>
+<ul>
+<li>glitchtip.aarch64-linux</li>
+<li>glitchtip.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132285,32 +127899,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358076035'>x86_64-linux anki-26.11</a></tt></summary>
-<ul>
-<li>ki-ng.x86_64-linux</li>
-<li>mnemosyne.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/358062649'>aarch64-linux interactive-html-bom-inti-cmnb-2.11.2-1</a></tt></summary>
 <ul>
 <li>kibot.aarch64-linux</li>
 <li>kibot.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-drf-standardized-errors-0.16.0</tt></summary>
-<ul>
-<li>lasuite-drive.x86_64-linux</li>
-<li>weblate.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132414,16 +128006,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux python3.14-vllm-0.35.0</tt></summary>
-<ul>
-<li>python314Packages.kserve.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-linux python3.14-radio-beam-0.3.10</tt></summary>
 <ul>
 <li>python314Packages.pvextractor.aarch64-linux</li>
@@ -132450,17 +128032,6 @@ Built for evals:
 <ul>
 <li>python314Packages.sphinxcontrib-wavedrom.aarch64-darwin</li>
 <li>python314Packages.xpybutil.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>2</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077638'>x86_64-linux python3.14-pytest-shared-session-scope-0.5.2</a></tt></summary>
-<ul>
-<li>python314Packages.swh-scheduler.x86_64-linux</li>
-<li>python314Packages.swh-storage.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132541,10 +128112,43 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-linux python3.14-cement-3.0.16</tt></summary>
+<ul>
+<li>sylkserver.aarch64-linux</li>
+<li>sylkserver.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>2</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/357680849'>aarch64-linux cmark-gfm-0.29.0.gfm.13</a></tt></summary>
 <ul>
 <li>tcl8Packages.tcl-cmark.aarch64-linux</li>
 <li>tcl9Packages.tcl-cmark.aarch64-linux</li>
+</ul>
+</details>
+</td>
+<td>2</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077278'>aarch64-linux python3.14-aioridwell-2025.09.0</a></tt></summary>
+<ul>
+<li>tests.home-assistant-components.ridwell.aarch64-linux</li>
+<li>tests.home-assistant-components.ridwell.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>2</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt><a href='https://hydra.nixos.org/build/358077614'>aarch64-linux python3.14-simplisafe-python-2026.09.0</a></tt></summary>
+<ul>
+<li>tests.home-assistant-components.simplisafe.aarch64-linux</li>
+<li>tests.home-assistant-components.simplisafe.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132583,9 +128187,10 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>aarch64-linux vikunja-frontend-2.9.1</tt></summary>
+<details><summary><tt>aarch64-linux openvaf-24.0.2</tt></summary>
 <ul>
-<li>vikunja.aarch64-linux</li>
+<li>vacask.aarch64-linux</li>
+<li>vacask.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132593,13 +128198,14 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux qui-web-1.40.0</tt></summary>
+<details><summary><tt>aarch64-linux python3.14-google-cloud-error-reporting-1.17.0</tt></summary>
 <ul>
-<li>qui.x86_64-linux</li>
+<li>weblate.aarch64-linux</li>
+<li>weblate.x86_64-linux</li>
 </ul>
 </details>
 </td>
-<td>1</td>
+<td>2</td>
 </tr>
 <tr>
 <td>
@@ -132666,16 +128272,6 @@ Built for evals:
 <details><summary><tt>aarch64-darwin riscv32-none-elf-nolibc-gcc-16.2.0</tt></summary>
 <ul>
 <li>cynthion.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-django-allauth-async-65.19.1.1</tt></summary>
-<ul>
-<li>glitchtip.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -132756,6 +128352,16 @@ Built for evals:
 <details><summary><tt><a href='https://hydra.nixos.org/build/357869397'>aarch64-linux cloudflared-2026.11.1</a></tt></summary>
 <ul>
 <li>koboldcpp.aarch64-linux</li>
+</ul>
+</details>
+</td>
+<td>1</td>
+</tr>
+<tr>
+<td>
+<details><summary><tt>aarch64-linux python3.13-moto-5.2.7</tt></summary>
+<ul>
+<li>krr.aarch64-linux</li>
 </ul>
 </details>
 </td>
@@ -132973,16 +128579,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux python3.14-cement-3.0.16</tt></summary>
-<ul>
-<li>sylkserver.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/357335587'>aarch64-darwin cc-wrapper-test-clang-libcxx-19.1.7</a></tt></summary>
 <ul>
 <li>tests.cc-wrapper.supported.aarch64-darwin</li>
@@ -132996,26 +128592,6 @@ Built for evals:
 <details><summary><tt><a href='https://hydra.nixos.org/build/357335594'>aarch64-darwin cc-wrapper-test-clang-libcxx-23.1.7</a></tt></summary>
 <ul>
 <li>tests.cc-wrapper.supported.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077276'>x86_64-linux python3.14-aioridwell-2025.09.0</a></tt></summary>
-<ul>
-<li>tests.home-assistant-components.ridwell.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt><a href='https://hydra.nixos.org/build/358077613'>x86_64-linux python3.14-simplisafe-python-2026.09.0</a></tt></summary>
-<ul>
-<li>tests.home-assistant-components.simplisafe.x86_64-linux</li>
 </ul>
 </details>
 </td>
@@ -133093,29 +128669,9 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<details><summary><tt>x86_64-linux openvaf-24.0.2</tt></summary>
-<ul>
-<li>vacask.x86_64-linux</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
 <details><summary><tt>aarch64-darwin versatiles-5.19.0-vendor-staging</tt></summary>
 <ul>
 <li>versatiles.aarch64-darwin</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux python3.14-google-cloud-error-reporting-1.17.0</tt></summary>
-<ul>
-<li>weblate.x86_64-linux</li>
 </ul>
 </details>
 </td>
