@@ -4,7 +4,7 @@ categories: nixpkgs:staging-next
 ---
 # Evals report
 
-*Report built at 2026-12-22 22:51:50 UTC*
+*Report built at 2026-12-23 02:55:50 UTC*
 
 Built for evals:
 
@@ -34895,7 +34895,7 @@ Built for evals:
 ### aarch64-linux
 
 
-<details><summary>3060 issues</summary>
+<details><summary>3061 issues</summary>
 <table>
 <thead><tr>
 <th>job</th>
@@ -44768,6 +44768,20 @@ Built for evals:
 <ul>
 <li>
 <b>=> Failed</b> <tt>python3.14-poetry-2.5.3</tt> <br /> <a href='https://hydra.nixos.org/build/358064975/step/1/log'>log</a>, <a href='https://hydra.nixos.org/build/358064975/step/1/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358064975/step/1/log/tail'>tail</a>
+</li>
+</ul>
+</details>
+</td>
+<td>Dependency failed</td>
+</tr>
+<tr>
+<td>
+<details><summary>
+<tt><a href='https://hydra.nixos.org/build/358064985'>pomerium.aarch64-linux</a></tt>
+</summary>
+<ul>
+<li>
+<b>=> Failed</b> <tt>pomerium-envoy-1.37.0-rc3-unstable-2026-11-02</tt> <br /> <a href='https://hydra.nixos.org/build/358064985/step/2/log'>log</a>, <a href='https://hydra.nixos.org/build/358064985/step/2/log/raw'>raw</a>, <a href='https://hydra.nixos.org/build/358064985/step/2/log/tail'>tail</a>
 </li>
 </ul>
 </details>
@@ -107203,7 +107217,7 @@ Built for evals:
 ### Still queued
 
 
-<details><summary>1547 issues</summary>
+<details><summary>1534 issues</summary>
 <table>
 <thead><tr>
 <th>job</th>
@@ -109354,13 +109368,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358062459'>godotPackages_4_6.godot-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358062427'>godotPackages_4_6.godot.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109389,13 +109396,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358062465'>godotPackages_4_8.godot-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358062426'>godotPackages_4_8.godot.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -109417,21 +109417,7 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358062461'>godot_4_6-mono.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/358062447'>godot_4_6.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358062467'>godot_4_8-mono.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -109558,34 +109544,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357688814'>haskell.compiler.ghc9123.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688798'>haskell.compiler.ghc9124.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688808'>haskell.compiler.ghc914.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688807'>haskell.compiler.ghc9141.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/357688809'>haskell.compiler.ghc9142.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -112861,13 +112819,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358064985'>pomerium.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357817700'>postfixadmin.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113330,13 +113281,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358065309'>python314Packages.ax-platform.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357819006'>python314Packages.azure-loganalytics.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -113443,13 +113387,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357819396'>python314Packages.boschshcpy.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358065337'>python314Packages.botorch.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -114422,13 +114359,6 @@ Built for evals:
 </tr>
 <tr>
 <td>
-<tt><a href='https://hydra.nixos.org/build/358066345'>python314Packages.optuna-dashboard.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
 <tt><a href='https://hydra.nixos.org/build/357824354'>python314Packages.oralb-ble.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
@@ -115151,13 +115081,6 @@ Built for evals:
 <tr>
 <td>
 <tt><a href='https://hydra.nixos.org/build/357826769'>python314Packages.surepy.aarch64-linux</a></tt>
-</td>
-<td>Queued</td>
-<th>aarch64-linux</th>
-</tr>
-<tr>
-<td>
-<tt><a href='https://hydra.nixos.org/build/358066966'>python314Packages.syne-tune.aarch64-linux</a></tt>
 </td>
 <td>Queued</td>
 <th>aarch64-linux</th>
@@ -127925,6 +127848,17 @@ Built for evals:
 </tr>
 <tr>
 <td>
+<details><summary><tt>aarch64-linux pomerium-envoy-1.37.0-rc3-unstable-2026-11-02</tt></summary>
+<ul>
+<li>pomerium.aarch64-linux</li>
+<li>pomerium.x86_64-linux</li>
+</ul>
+</details>
+</td>
+<td>2</td>
+</tr>
+<tr>
+<td>
 <details><summary><tt><a href='https://hydra.nixos.org/build/358019728'>aarch64-darwin ponyc-0.68.0</a></tt></summary>
 <ul>
 <li>pony-corral.aarch64-darwin</li>
@@ -128338,16 +128272,6 @@ Built for evals:
 <details><summary><tt>aarch64-linux electron-unwrapped-44.11.5</tt></summary>
 <ul>
 <li>pandoc-drawio-filter.aarch64-linux</li>
-</ul>
-</details>
-</td>
-<td>1</td>
-</tr>
-<tr>
-<td>
-<details><summary><tt>x86_64-linux pomerium-envoy-1.37.0-rc3-unstable-2026-11-02</tt></summary>
-<ul>
-<li>pomerium.x86_64-linux</li>
 </ul>
 </details>
 </td>
